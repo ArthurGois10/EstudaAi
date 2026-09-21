@@ -5,7 +5,8 @@
     /*Cores principais*/
     --cor-primaria: #2363EB;
     --cor-secundaria: #1d4ed8;
-    --cor-fundo: #0F172A;
+    --cor-fundo: #000A16;
+    --cor-extra: #0b1422;
 
     /*Cores Textos*/
     --cor-texto: #ffffff;
@@ -30,7 +31,7 @@
     padding: 0;
     box-sizing: border-box;
 
-    font-family: "Inter", sans-serif;
+    font-family: var(--font-1);
 
     background-color: var(--cor-fundo);
     color: var(--cor-branco);
@@ -39,13 +40,7 @@ body{
     font-family: "Inter", sans-serif;
 }
 button{
-    margin: 10px;
-    padding: 1rem;
-
-    border: solid 1px transparent;
-    border-radius: 24px;
-
-    background-color: var(--cor-cinza);
+    padding: 0px;
 }
 
 body{
@@ -54,26 +49,163 @@ body{
 
 /*==============Especificos==============*/
     header{
-        padding: 0px;
+        padding: 20px;
     }
-
         .logo-titulo{
             padding: 0px;
-        }
 
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+            .logo-titulo img{
+                padding: 0px;
+                margin: 20px;
+                width: 100%;
+                width: 100px;
+                height: auto;
+            }
+            .logo-titulo h1{
+                padding: 0px;
+                margin: 20px;
+            }
+            .logo-titulo h1 span {
+                color: var(--cor-primaria);
+            }
+
+        .botoes-nav{
+            padding: 0px;
+
+            display: flex;
+            align-items: center;
+            flex-direction: row;
+        }
+            .botoes-nav .botao-nav{
+                display: flex;
+                flex-direction: row;
+                gap: 10px;
+
+                padding: 1rem;
+                margin: 10px;
+
+                background-color: transparent;
+                border: solid 1px transparent;
+                border-radius: 28px;
+
+                font-size: 18px;
+                color: var(--cor-branco)
+            }
+            .botoes-nav .botao-nav-ativo{
+                display: flex;
+                flex-direction: row;
+                gap: 10px;
+
+                padding: 1rem;
+                margin: 10px;
+
+                background-color: transparent;
+                border: solid 1px transparent;
+                border-radius: 28px;
+
+                font-size: 18px;
+                color: var(--cor-primaria);
+            }
+
+        .barra-pesquisa {
+            padding: 0 10px;
+            display: flex;
+            flex-direction: right;
+            align-items: center;
+            gap: 0px;
+
+            width: 300px;
+            height: 40px;
+            background-color: var(--cor-extra);
+            border: 1px solid transparent;
+            border-radius: 20px;
+        }
+            .barra-pesquisa input{
+                flex: 1;
+
+                background: transparent;
+                border: none;
+                outline: none;
+            }
+            .barra-pesquisa button{
+                width: 100%;
+                height: 100%;
+
+                background: transparent;
+                border: none;
+                outline: none;
+
+                cursor: pointer;
+            }
+        
+        .botoes-login{
+            padding: 0px;
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+        }
+            .botao-login1{
+                display: flex;
+                flex-direction: row;
+                gap: 10px;
+
+                padding: 1rem;
+                margin: 10px;
+
+                background-color: transparent;
+                border: solid 1px transparent;
+                border-radius: 6px;
+
+                font-size: 18px;
+                color: var(--cor-branco)
+            }
+            .botao-login2{
+                display: flex;
+                flex-direction: row;
+                gap: 10px;
+
+                padding: 1rem;
+                margin: 10px;
+
+                background-color: var(--cor-primaria);
+                border: solid 1px transparent;
+                border-radius: 6px;
+
+                font-size: 18px;
+                color: var(--cor-branco)
+            }
 
     main{
         padding: 0px;
     }
+        .titulo-principal{
+            padding: 0px;
+        }
+
+        .bot-comecar{
+            padding: 0px;
+        }
+
+        .texto-inicial{
+            padding: 0px;
+        }
+            .texto-inicial img{
+                padding: 0px;
+                margin: 20px;
+                width: 100%;
+                width: 100px;
+                height: auto;
+            }
+
+
+
 
     footer{
         padding: 0px;
     }
 
-    .logo-titulo img{
-    padding: 0px;
-    margin: 20px;
-    width: 100%;
-    width: 100px;
-    height: auto;
-}
+    
