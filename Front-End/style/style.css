@@ -1,9 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/*==============Variaveis==============*/
 :root{
     /*Cores principais*/
     --cor-primaria: #2363EB;
-    --cor-secundaria: ;
-    --cor-fundo: ;
+    --cor-secundaria: #1d4ed8;
+    --cor-fundo: #0F172A;
 
     /*Cores Textos*/
     --cor-texto: #ffffff;
@@ -11,7 +13,7 @@
 
     /*Cores Padrão*/
     --cor-branco: #ffffff;
-    --cor-cinza: ;
+    --cor-cinza: gray;
     --cor-preto: #000000;
 
     --cor-erro: red;
@@ -20,20 +22,58 @@
 
     /*Fontes*/
     --font-1: "Inter", sans-serif;
-;
 }
 
-
-
-
+/*==============Geral==============*/
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+
     font-family: "Inter", sans-serif;
+
+    background-color: var(--cor-fundo);
+    color: var(--cor-branco);
 }
 body{
     font-family: "Inter", sans-serif;
 }
+button{
+    margin: 10px;
+    padding: 1rem;
+
+    border: solid 1px transparent;
+    border-radius: 24px;
+
+    background-color: var(--cor-cinza);
+}
+
+body{
+    padding: 0px;
+}
+
+/*==============Especificos==============*/
+    header{
+        padding: 0px;
+    }
+
+        .logo-titulo{
+            padding: 0px;
+        }
 
 
+    main{
+        padding: 0px;
+    }
+
+    footer{
+        padding: 0px;
+    }
+
+    .logo-titulo img{
+    padding: 0px;
+    margin: 20px;
+    width: 100%;
+    width: 100px;
+    height: auto;
+}
