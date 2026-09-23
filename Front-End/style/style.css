@@ -199,6 +199,10 @@ footer{
                 font-size: 18px;
                 color: var(--cor-branco)
             }
+            .botoes-login .botao-login1 {
+                border: solid 1px var(--cor-branco);
+            }
+
 
     main{
         padding: 0px;
@@ -233,7 +237,7 @@ footer{
     ===============================
             IMAGEM PRINCIPAL*/
                 .titulo-principal-imagem .imagem-principal{
-                    width: 600px;
+                    width: 700px;
                     height: auto;
                     margin-top: 0.5rem;
                 }
