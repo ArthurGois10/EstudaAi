@@ -35,36 +35,42 @@
 
     background-color: var(--cor-fundo);
     color: var(--cor-branco);
+    text-decoration: none;
 }
-body{
-    font-family: "Inter", sans-serif;
+html, body {
+    width: 100%;
+    max-width: 100%;
 }
 a{
     padding: 0px;
+    text-align: center;
+
+    /*CENTRALIZA TEXTO EM TODOS OS BOTÕES*/
+    align-items: center;
+    justify-content: center;
 }
 
 body{
-    padding: 0px;
+    padding: 1rem;
 }
 
-main{
-    text-align: center;
-    margin-bottom: 2rem;
-}
 
 footer{
     text-align: center;
 }
 /*==============Especificos==============*/
     header{
-        padding: 20px;
+        padding: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
     }
         .logo-titulo{
             padding: 0px;
 
             display: flex;
             align-items: center;
-            justify-content: center;
+            justify-content: space-between;
             gap: 10px;
         }
             .logo-titulo img{
@@ -160,6 +166,9 @@ footer{
             .botao-login1{
                 display: flex;
                 flex-direction: row;
+                text-align: center;
+                align-items: center;
+                justify-content: center;
                 gap: 10px;
 
                 padding: 1rem;
@@ -175,6 +184,9 @@ footer{
             .botao-login2{
                 display: flex;
                 flex-direction: row;
+                text-align: center;
+                align-items: center;
+                justify-content: center;
                 gap: 10px;
 
                 padding: 1rem;
@@ -190,32 +202,41 @@ footer{
 
     main{
         padding: 0px;
+        margin-bottom: 2rem;
+        
+        display: flex;
+        flex-direction: column;
     }
         .titulo-principal{
             padding: 0px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
         }
-
-        .imagem-principal{
-            width: 100%;
-            height: 100%;
-            margin-top: 0.5rem;
-        }
-
-        .bot-principal{
-            padding: 1rem;
-            display: grid;
-        }
-
-        .bot-comecar{
-            padding: 1rem;
-            border: 1px solid transparent;
-            background-color: var(--cor-primaria);
-            border-radius: 20px;
-        }
-
-        .bot-jatenho{
-            padding: 1rem;
-        }
+            .titulo-principal span{
+                color: var(--cor-primaria);
+            }
+            .info-principal{
+                padding: 0px;
+            }
+                .titulo-principal-texto{
+                    padding: 0px 20px 20px 20px;
+                }
+                .bot-principal{
+                    padding: 1rem;
+                    display: grid;
+                    width: 250px;
+                    height: auto;
+                }
+            /*INFO PRINCIPAL
+    ===============================
+            IMAGEM PRINCIPAL*/
+                .titulo-principal-imagem .imagem-principal{
+                    width: 600px;
+                    height: auto;
+                    margin-top: 0.5rem;
+                }
 
         .texto-inicial{
             padding: 0px;
@@ -235,4 +256,42 @@ footer{
         padding: 0px;
     }
 
-    
+
+
+
+@media (max-width: 960px) {
+    *{
+        flex-direction: column;
+    }
+
+        header {
+            flex-direction: column;
+        }
+
+            .logo-titulo{
+                flex-direction: row;
+            }
+            .botoes-nav {
+                flex-direction: column;
+            }
+            .botoes-login {
+                flex-direction: row;
+            }
+
+        main{
+            padding: 0px;
+        }
+
+            .titulo-principal{
+                padding: 0px;
+                display: flex;
+                flex-direction: column;
+            }
+
+                .titulo-principal-imagem .imagem-principal{
+                    width: 300px;
+                    height: auto;
+                    margin-top: 0.5rem;
+                }
+            
+}
