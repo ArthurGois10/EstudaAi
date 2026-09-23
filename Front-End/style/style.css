@@ -312,6 +312,10 @@ footer{
                     height: auto;
                     margin-top: 0.5rem;
                 }
+
+            .subt-principal-texto{
+                margin-top: 1rem;
+            }
             
              .texto-inicial{
                 text-align: center;
