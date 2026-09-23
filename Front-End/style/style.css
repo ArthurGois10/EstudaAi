@@ -244,17 +244,26 @@ footer{
 
         .texto-inicial{
             padding: 0px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
         }
             .texto-inicial img{
                 padding: 0px;
-                margin: 20px;
+                margin-top: 1rem;
                 width: 100%;
                 width: 100px;
                 height: auto;
             }
 
 
-
+            .texto-inicial1{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+            }
 
     footer{
         padding: 0px;
@@ -306,6 +315,8 @@ footer{
             
              .texto-inicial{
                 text-align: center;
+                display: grid;
+                justify-content: center;
             }
 
             .bot-principal{
@@ -314,4 +325,8 @@ footer{
                     width: 100%;
                     height: auto;
                 }
+
+            .texto-inicial1{
+                text-align: center;
+            }
 }
