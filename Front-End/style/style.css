@@ -163,6 +163,16 @@ footer{
             flex-direction: row;
             gap: 10px;
         }
+        .botao-login1:hover{/*Reatividade*/
+            border: 1px solid var(--cor-branco);
+            transition: 0.4s;
+        }
+        .botao-login2:hover{/*Reatividade*/
+            background-color: var(--cor-branco);
+            color: var(--cor-preto);
+
+            transition: 0.4s;
+        }
             .botao-login1{
                 display: flex;
                 flex-direction: row;
@@ -189,6 +199,7 @@ footer{
                 justify-content: center;
                 gap: 10px;
 
+
                 padding: 1rem;
                 margin: 10px;
 
@@ -199,10 +210,7 @@ footer{
                 font-size: 18px;
                 color: var(--cor-branco)
             }
-            .botoes-login .botao-login1 {
-                border: solid 1px var(--cor-branco);
-            }
-
+            
 
     main{
         padding: 0px;
@@ -215,7 +223,6 @@ footer{
             padding: 0px;
             display: flex;
             flex-direction: row;
-            justify-content: space-between;
             align-items: center;
         }
             .titulo-principal span{
@@ -237,22 +244,69 @@ footer{
                     width: 250px;
                     height: auto;
                 }
-            /*INFO PRINCIPAL
-    ===============================
-            IMAGEM PRINCIPAL*/
                 .titulo-principal-imagem .imagem-principal{
                     width: 700px;
                     height: auto;
                     margin-top: 0.5rem;
                 }
+    /*===============================================
+    ================EXPLORAR-PAGINA==================
+    =================================================*/
 
-        .texto-inicial{
+            .explorar-inicial{
+                padding: 0px;
+                display: flex;
+                flex-direction: column;
+            }
+            .explorar-inicial h2 {
+                padding: 0px 0px 10px 0px;
+            }
+                .explorar-materias{
+                    display: flex;
+                    flex-direction: row;
+                    flex-wrap: wrap;
+                    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                    padding: 0px 0px 30px 0px;
+                    gap: 30px;
+                }
+                    .card-exp-materiais {
+                        display: flex;
+                        flex-direction: column;
+                        align-items: flex-start;
+                        justify-content: flex-end;
+
+                        padding: 10px;
+                        width: 250px;
+                        height: 100px;
+                        border: 1px solid var(--cor-branco);
+                        border-radius: 8px;
+                    }
+
+                .explorar-conteudos{
+                    display: flex;
+                    flex-direction: row;
+                    flex-wrap: wrap;
+                    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                    padding: 0px 0px 10px 0px;
+                    gap: 30px;
+                }
+                    .card-exp-conteudos {
+                        padding: 25px;
+                        border: 1px solid var(--cor-branco);
+                        border-radius: 8px;
+                        text-align: center;
+                        align-items: center;
+                        justify-content: center;
+                    }
+
+
+        .cards-inicio{
             padding: 0px;
             display: flex;
             flex-direction: row;
             justify-content: space-between;
         }
-            .texto-inicial img{
+            .card-inicio1 img{
                 padding: 0px;
                 margin-top: 1rem;
                 width: 100%;
@@ -261,7 +315,7 @@ footer{
             }
 
 
-            .texto-inicial1{
+            .card-inicio1{
                 display: flex;
                 flex-direction: column;
                 align-items: center;
@@ -282,10 +336,15 @@ footer{
 
 
 
+@media (max-width: 1250px) {
+        .explorar-materias {
+            gap: 20px;
+            
+        }
+}
+
 @media (max-width: 960px) {
-    *{
-        flex-direction: column;
-    }
+  
 
         header {
             flex-direction: column;
@@ -317,14 +376,16 @@ footer{
                     margin-top: 0.5rem;
                 }
 
-            .subt-principal-texto{
-                margin-top: 1rem;
-            }
+                .subt-principal-texto{
+                    margin-top: 1rem;
+                }
             
-             .texto-inicial{
+             .cards-inicio{
                 text-align: center;
                 display: grid;
                 justify-content: center;
+
+                padding: 30px 0px 0px 0px;
             }
 
             .bot-principal{
@@ -334,7 +395,28 @@ footer{
                     height: auto;
                 }
 
-            .texto-inicial1{
+            .card-inicio1{
                 text-align: center;
             }
+
+            .explorar-inicial{
+                width: 100%;
+                min-width: 0;
+            }
+                .explorar-materias{
+                        display: flex;
+                        width: 100%;
+                        max-width: 100%;
+                        min-width: 0;
+                        flex-wrap: nowrap;
+
+                        gap: 20px;
+                        overflow-x: auto;
+                }
+                    .card-exp-materiais{
+                            width: 200px;
+                            height: auto;
+                            border: 1px solid var(--cor-branco);
+                            flex-shrink: 0;
+                    }
 }
