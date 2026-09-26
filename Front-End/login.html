@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/estudai.png">
+    <title>Estuda Aí - Início</title>
+    <!--FONTE MONTSERRAT BOLD-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+
+    <!--FONTE MONTSERRAT MEDIUM-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body>
+    <header>
+        
+            <div class="logo-titulo">
+                <img src="images/estudai.png" alt="Logo Estuda Aí" class="logo">
+                <h1>Estuda <span>Aí</span></h1>
+            </div>
+
+        <nav>
+            <div class="botoes-nav">
+                <a href="index.html" class="botao-nav-ativo">Início</a>
+                <a href="explorar.html" class="botao-nav">Explorar</a>
+                <a href="planos.html" class="botao-nav">Planos</a>
+            </div>
+        </nav>
+
+            <div class="botoes-login">
+                <a href="login.html" class="botao-login1">Entrar</a>
+                <a href="login.html" class="botao-login2">Criar conta</a>
+            </div>
+    </header>
+
+    <main>
+        <div class="login">
+        <section class="entrar-login">
+            <h1 class="titulo-box1">Entre na sua conta</h1>
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" class="email-entrar-in" required placeholder="seu@email.com">
+            
+            <br>
+
+            <label for="password">Senha:</label>
+            <input type="password" id="password" class="senha-entrar-in" required placeholder="Digite sua senha">
+
+            <button type="submit" class="b-entrar-login">Entrar</button>
+        </section>
+        
+        <section class="criar-login">
+            <h1 class="titulo-box2">Crie sua conta</h1>
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" class="email-criar-in" required placeholder="seu@email.com">
+            
+            <br>
+
+            <label for="password">Senha:</label>
+            <input type="password" id="password" class="senha-criar-in" required placeholder="Digite sua senha">
+            
+            <br>
+
+            <label for="password">Confirme sua senha:</label>
+            <input type="password" id="password" class="senha-criar-conf-in" required placeholder="Confirme sua senha">
+
+            <br>
+
+            <label for="data">Nascimento:</label>
+            <input type="date" id="data" name="data">
+
+            <br>
+
+            <input type="checkbox" id="termos-aceitar" value="sim">
+            <label for="termos-aceitar">Aceito os termos de uso</label>
+
+            <br>
+
+            <button type="submit" class="b-criar-login">Criar</button>
+        </section>
+        </div>
+
+    </main>
+
+    <footer>
+        <ul>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+        <p>&copy;2026 Estuda Aí - Todos os direitos reservados.</p>
+        <br>
+    </footer>
+
+</body>
+
+</html>

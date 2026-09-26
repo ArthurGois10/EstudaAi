@@ -54,6 +54,9 @@ body{
     padding: 1rem;
 }
 
+button{
+    cursor: pointer;
+}
 
 footer{
     text-align: center;
@@ -333,8 +336,57 @@ footer{
             margin: 0;
             }
 
+            /*===============================================
+    ================LOGIN-PÁGINA==================
+    =================================================*/
+
+    .login {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .entrar-login, .criar-login {
+        border: 1px solid var(--cor-primaria);
+        border-radius: 20px;
+        padding: 1rem;
+    }
+
+    .titulo-box1, .titulo-box2{
+        text-align: center;
+    }
+
+    #email, #password, #data {
+        border-color: var(--cor-primaria);
+        width: 100%;
+        margin: 5px;
+        color: var(--cor-preto);
+        background-color: var(--cor-branco);
+        padding: 0.5rem;
+        border-radius: 10px;
+    }
+
+    .b-criar-login, .b-entrar-login {
+        display: flex;
+        flex-direction: row;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
 
 
+        padding: 1rem;
+        margin: auto;
+        margin-top: 1rem;
+
+        background-color: var(--cor-primaria);
+        border: solid 1px transparent;
+        border-radius: 6px;
+
+        font-size: 18px;
+        color: var(--cor-branco)
+
+    }
 
 @media (max-width: 1250px) {
         .explorar-materias {
@@ -419,4 +471,10 @@ footer{
                             border: 1px solid var(--cor-branco);
                             flex-shrink: 0;
                     }
+
+    .login {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
 }
