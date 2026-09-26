@@ -366,6 +366,14 @@ footer{
         border-radius: 10px;
     }
 
+    .termos{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 10px;
+        gap: 5px;
+    }
+
     .b-criar-login, .b-entrar-login {
         display: flex;
         flex-direction: row;
