@@ -35,7 +35,6 @@
     box-sizing: border-box;
 
     font-family: var(--font-1);
-    text-decoration: none;
 }
 html, body {
     width: 100%;
@@ -53,8 +52,6 @@ a{
 body{
     background-color: var(--cor-branco);
     color: var(--cor-preto);
-    padding: 2rem;
-    min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
@@ -87,6 +84,7 @@ footer{
     .logo-titulo{
         display: flex;
         justify-content: center;
+        
     }
 
 /*==============Sidebar==============*/
@@ -204,4 +202,22 @@ footer{
 main,
 footer {
     margin-left: 240px;
+}
+
+@media (max-width: 960px) {
+*{
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    max-width: 100%;
+}
+    .sidebar{
+        
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        position: static;
+    }
 }
