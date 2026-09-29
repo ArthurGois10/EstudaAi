@@ -35,7 +35,6 @@
     box-sizing: border-box;
 
     font-family: var(--font-1);
-    text-decoration: none;
 }
 html, body {
     width: 100%;
@@ -242,12 +241,19 @@ footer {
 @media (max-width: 960px) {
     *{
         padding: 0px;
+        display: flex;
+        flex-direction: column;
+
+        width: 100%;
+        max-width: 100%;
     }
 
     .sidebar {
-        position: static;
+        top: 0;
+        left: 0;
         width: 100%;
         height: auto;
+        position: static;
     }
         .sidebar a{
             width: 100%;
