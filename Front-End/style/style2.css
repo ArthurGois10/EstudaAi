@@ -53,14 +53,14 @@ a{
 body{
     background-color: var(--cor-branco);
     color: var(--cor-preto);
-    padding: 2rem;
-    min-height: 100vh;
+    padding: 0px;
     display: flex;
     flex-direction: column;
 }
 
 main{
     flex: 1;
+    padding: 20px 30px;
 }
 
 button{
@@ -76,7 +76,7 @@ footer{
     padding: 0;
     margin: 0;
 }
-
+/*==========Logo========*/
     .logo{
         width: 100px;
         height: auto;
@@ -91,31 +91,41 @@ footer{
 
 /*==============Sidebar==============*/
 .sidebar {
-    position: fixed;
-    top: 0;
-    left: 0;
     width: 240px;
     height: 100vh;
+    grid-area: sidebar;
+
+    position: fixed;
+    left: 0;
+    top: 0;
 
     display: flex;
     flex-direction: column;
-    padding: 1rem;
 
+    padding: 1rem;
     background-color: var(--cor-fundo);
 }
 
-.sidebar a{
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
-    gap: 10px;
-}
+    .sidebar a{
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        max-width: 200px;
+        max-height: 50px;
+        gap: 10px;
+        padding: 20px;
+        color: var(--cor-branco);
+    }
+    .sidebar a:hover{
+        background-color: var(--cor-cinza);
+        transition: 0.4s;
+    }
 
-.textos-sidebar{
-    display: grid;
-    text-align: center;
-    gap: 1rem;
-}
+    .textos-sidebar{
+        display: grid;
+        text-align: center;
+        gap: 1rem;
+    }
 
 .textos-sidebar img{
     width: 30px;
@@ -136,18 +146,15 @@ footer{
     text-align: left;
 }
 
-.sidebar a {
-    color: var(--cor-branco);
-}
-
 .txt-rec{
     margin-top: 2rem;   
 }
 
 .conteudos-recomendados{
     display: flex;
-    flex-wrap: wrap;
-    gap: 1.5rem;
+    flex-direction: row;
+    gap: 1rem;
+    overflow-x: auto;
     margin-top: 2rem;
 }
 
@@ -158,28 +165,36 @@ footer{
     border: 1px solid var(--cor-preto);
     border-radius: 10px;
     padding: 1rem;
-    width: 250px;
+    min-width: 250px;
+    flex-shrink: 0;
 }
 
-.conteudos-cards a{
-    color: var(--cor-branco);
-    text-decoration: none;
-}
+    .conteudos-cards a{
+        color: var(--cor-branco);
+        text-decoration: none;
+    }
 
-.conteudos-cards img{
-    width: 100px;
-    height: auto;
-}
+    .conteudos-cards img{
+        width: 100px;
+        height: auto;
+    }
 
 .inicio-tit, .inicio-tit2{
     margin-top: 2rem;
+    color: var(--cor-preto);
 }
+    .inicio-tit span, .inicio-tit2 span{
+        margin-top: 2rem;
+        color: var(--cor-primaria);
+    }
 
 .exp-disciplina{
     display: flex;
-    flex-wrap: wrap;
-    gap: 1.5rem;
+    flex-direction: row;
+    gap: 1rem;
+    overflow-x: auto;
     margin-top: 2rem;
+    padding: 10px;
 }
 
 .conteudos-cards2{
@@ -188,20 +203,66 @@ footer{
     text-align: center;
     border-radius: 10px;
     padding: 1rem;
-    width: 275px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.4);
+    min-width: 275px;
+    flex-shrink: 0;
 }
 
-.conteudos-cards2 a{
-    color: var(--cor-preto);
-    text-decoration: none;
-}
+    .conteudos-cards2 a{
+        color: var(--cor-preto);
+        text-decoration: none;
+    }
 
-.conteudos-cards2 img{
-    width: 100px;
-    height: auto;
-}
+    .conteudos-cards2 img{
+        width: 100px;
+        height: auto;
+    }
 
 main,
 footer {
     margin-left: 240px;
+}
+
+    footer{
+        padding: 0px;
+        background-color: var(--cor-fundo);
+        color: var(--cor-branco);
+    }
+
+        footer ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            color: var(--cor-branco);
+            }
+        footer a{
+            color: var(--cor-primaria);
+        }
+
+@media (max-width: 960px) {
+    *{
+        padding: 0px;
+    }
+
+    .sidebar {
+        position: static;
+        width: 100%;
+        height: auto;
+    }
+        .sidebar a{
+            width: 100%;
+            justify-content: center;
+        }
+        .textos-sidebar {
+            justify-items: center;
+        }
+
+    aside{
+        height: 100%;
+    }
+
+    main,
+    footer {
+        margin-left: 0;
+    }
 }
