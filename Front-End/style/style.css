@@ -48,6 +48,7 @@ a{
     /*CENTRALIZA TEXTO EM TODOS OS BOTÕES*/
     align-items: center;
     justify-content: center;
+    text-decoration: none;
 }
 
 body{
