@@ -209,6 +209,26 @@ footer{
         height: auto;
     }
 
+.conteudos-cards3{
+    background-color: var(--cor-primaria);
+    color: var(--cor-branco);
+    text-align: center;
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.4);
+    min-width: 275px;
+    flex-shrink: 0;
+}
+
+    .conteudos-cards3 a{
+        color: var(--cor-branco);
+    }
+
+    .conteudos-cards3 img{
+        width: 100px;
+        height: auto;
+    }
+
 main,
 footer {
     margin-left: 240px;
