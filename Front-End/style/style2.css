@@ -229,6 +229,195 @@ footer{
         height: auto;
     }
 
+
+/*=============================================================
+===========================TELA CONFIG=========================
+===============================================================*/
+
+.config-secao{
+    background-color: var(--cor-cinza-claro);
+    border-radius: 10px;
+    padding: 2rem;
+    margin-top: 1rem;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+    border: 2px solid var(--cor-fundo);
+}
+/*Perfil*/
+    .config-perfil{
+        display: flex;
+        align-items: center;
+        margin-bottom: 2rem;
+        gap: 1rem;
+    }
+        .foto-perfil{
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: 1px solid var(--cor-preto);
+            background-color: var(--cor-primaria);
+            padding: 10px;
+            object-fit: cover;
+        }
+        .config-perfil-texto{
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+
+/*Informações*/
+    .config-campos{
+        display: grid;
+        gap: 1rem;
+    }
+        .campo-config{
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+        .campo-config label{
+            font-weight: 600;
+        }
+        .campo-config input,
+        .campo-config select,
+        .select-config{
+            width: 100%;
+            padding: 10px;
+
+            border: 1px solid var(--cor-fundo);
+            border-radius: 8px;
+
+            background-color: var(--cor-branco);
+            color: var(--cor-preto);
+        }
+/*Botoes geral*/
+        .botao-config,
+        .botao-salvar,
+        .botao-perigo{
+            border-radius: 8px;
+            padding: 10px 18px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .botao-config{
+            background-color: var(--cor-fundo);
+            color: var(--cor-branco);
+        }
+            .botao-config:hover{
+                background-color: var(--cor-secundaria);
+            }
+
+        .botao-salvar{
+            background-color: var(--cor-primaria);
+            color: var(--cor-branco);
+            margin-top: 1.5rem;
+            border: none;
+        }
+            .botao-salvar:hover{
+                background-color: var(--cor-fundo);
+            }
+
+
+
+/*Selecionar materias*/
+        .config-secao p{
+            color: var(--cor-cinza);
+        }
+        .materias-config{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        .materia-config{
+            background-color: var(--cor-branco);
+            border: 1px solid var(--cor-fundo);
+            border-radius: 8px;
+            padding: 10px 15px;
+            cursor: pointer;
+        }
+        .materia-config input{
+            margin-right: 5px;
+        }
+
+/*Config visual (tema/tamanho)*/
+    .config-opcao{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2rem;
+        padding: 1rem 0;
+        border-bottom: 1px solid var(--cor-fundo);
+    }
+        .config-opcao p{
+            margin-top: 5px;
+            color: var(--cor-cinza);
+        }
+        .config-opcao:last-child{
+            border-bottom: none;
+        }
+
+/*Switchs - Botoes deslizantes*/
+.switch{
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 26px;
+    flex-shrink: 0;
+}
+    .switch input{
+        display: none;
+    }
+
+.slider{
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background-color: var(--cor-cinza);
+    border-radius: 30px;
+    transition: 0.3s;
+}
+    .slider::before{
+        content: "";
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        left: 3px;
+        top: 3px;
+        background-color: var(--cor-branco);
+        border-radius: 50%;
+        transition: 0.3s;
+    }
+
+        .switch input:checked + .slider{
+            background-color: var(--cor-primaria);
+        }
+
+        .switch input:checked + .slider::before{
+            transform: translateX(24px);
+        }
+
+/*Conta e segu*/
+        .sair:hover{
+            background-color: var(--cor-erro);
+        }
+
+/*Excluir conta*/
+.perigo{
+    border: 2px solid var(--cor-erro);
+}
+
+.botao-excluir{
+    background-color: var(--cor-erro);
+    color: var(--cor-branco);
+
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-weight: 600;
+
+    border: transparent;
+}
 main,
 footer {
     margin-left: 240px;
@@ -267,10 +456,39 @@ footer {
             justify-items: center;
         }
 
+main,
+footer {
+    margin-left: 0;
+}
 
 
-    main,
-    footer {
-        margin-left: 0;
+/*Tela configs*/
+    .config-secao{
+        padding: 1rem;
+    }
+
+    .config-perfil{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .config-opcao{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .materias-config{
+        flex-direction: column;
+    }
+
+    .materia-config{
+        width: 100%;
+    }
+
+    .botao-salvar,
+    .botao-config,
+    .botao-excluir{
+        width: 100%;
     }
 }

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/estudai.png">
+    <title>Estuda Aí - Início</title>
+    <!--FONTE MONTSERRAT BOLD-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+
+    <!--FONTE MONTSERRAT MEDIUM-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style/style2.css">
+</head>
+
+<body>
+    <header>
+        <aside class="sidebar">
+            <div class="logo-titulo">
+                <img src="images/estudai.png" alt="Logo Estuda Aí" class="logo">
+            </div>
+            
+            <div class="textos-sidebar">
+                <a href="dashboard.html" class="item-sidebar">
+                    <img src="images/inicio.png">
+                    Início
+                </a>
+                
+                <a href="busca.html" class="item-sidebar">
+                    <img src="images/explorar.png">
+                    Explorar
+                </a>
+                
+                <a href="meuscont.html" class="item-sidebar">
+                    <img src="images/meusconteudos.png">
+                    Meus conteúdos
+                </a>
+
+                <a href="progresso.html" class="item-sidebar">
+                    <img src="images/favoritos.png">
+                    Progresso
+                </a>
+                
+                <a href="anotacao.html" class="item-sidebar">
+                    <img src="images/avaliacoes.png">
+                    Anotações
+                </a>
+
+                <a href="exercicios.html" class="item-sidebar">
+                    <img src="images/simulados.png">
+                    Exercícios
+                </a>
+
+                <a href="agenda.html" class="item-sidebar">
+                    <img src="images/agenda.png">
+                    Agenda
+                </a>
+
+                <a href="config.html" class="item-atual">
+                    <img src="images/config.png">
+                    Configurações
+                </a>
+            </div>
+        </aside>
+    </header>
+
+    <main>
+        
+        <h1>Olá, Usuário!</h1>
+        <p>Aqui você pode editar as preferências da sua conta</p>
+
+        <h2 class="inicio-tit">Perfil</h2>
+
+        <section class="config-secao">
+            <div class="config-perfil">
+                <img src="images/alvo.png" alt="Foto de perfil" class="foto-perfil">
+
+                <div class="config-perfil-texto">
+                    <h3>Foto de perfil</h3>
+                    <p>Altere a imagem da sua conta</p>
+
+                    <button class="botao-config">
+                        Alterar foto
+                    </button>
+                </div>
+            </div>
+
+            <div class="config-campos">
+                <div class="campo-config">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" placeholder="Usuário">
+                </div>
+
+                <div class="campo-config">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="exemplo@gmail.com">
+                </div>
+
+                <div class="campo-config">
+                    <label for="nivel">Nível de ensino</label>
+
+                    <select id="nivel">
+                        <option>Ensino Fundamental</option>
+                        <option>Ensino Médio</option>
+                        <option>Vestibular</option>
+                        <option>Faculdade</option>
+                    </select>
+                </div>
+            </div>
+
+            <button class="botao-salvar">
+                Salvar alterações
+            </button>
+        </section>
+
+        <h2 class="inicio-tit">Preferências de estudo</h2>
+        <section class="config-secao">
+            <h3>Matérias de interesse</h3>
+            <p>Selecione as matérias que você deseja acompanhar.</p>
+
+            <div class="materias-config">
+                <label class="materia-config">
+                    <input type="checkbox">
+                    Programação
+                </label>
+
+                <label class="materia-config">
+                    <input type="checkbox">
+                    Matemática
+                </label>
+
+                <label class="materia-config">
+                    <input type="checkbox">
+                    Física
+                </label>
+
+                <label class="materia-config">
+                    <input type="checkbox">
+                    Robótica
+                </label>
+
+                <label class="materia-config">
+                    <input type="checkbox">
+                    História
+                </label>
+
+                <label class="materia-config">
+                    <input type="checkbox">
+                    Biologia
+                </label>
+
+                <label class="materia-config">
+                    <input type="checkbox">
+                    Português
+                </label>
+
+                <label class="materia-config">
+                    <input type="checkbox">
+                    Química
+                </label>
+
+                <label class="materia-config">
+                    <input type="checkbox">
+                    Geografia
+                </label>
+
+                <label class="materia-config">
+                    <input type="checkbox">
+                    Redação
+                </label>
+            </div>
+        </section>
+
+        <h2 class="inicio-tit">Aparência</h2>
+        <section class="config-secao">
+            <div class="config-opcao">
+                <div>
+                    <h3>Tema escuro</h3>
+                    <p>Utilizar o EstudaAí no modo escuro.</p>
+                </div>
+
+                <label class="switch">
+                    <input type="checkbox" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="config-opcao">
+                <div>
+                    <h3>Tamanho do texto</h3>
+                    <p>Escolha o tamanho dos textos da plataforma.</p>
+                </div>
+
+                <select class="select-config">
+                    <option>Pequeno</option>
+                    <option selected>Médio</option>
+                    <option>Grande</option>
+                </select>
+
+            </div>
+        </section>
+
+
+        <h2 class="inicio-tit">Notificações</h2>
+        <section class="config-secao">
+            <div class="config-opcao">
+                <div>
+                    <h3>Novos conteúdos</h3>
+                    <p>Receba avisos quando novos conteúdos forem adicionados.</p>
+                </div>
+
+                <label class="switch">
+                    <input type="checkbox" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="config-opcao">
+                <div>
+                    <h3>Lembretes de estudo</h3>
+                    <p>Receba lembretes relacionados à sua agenda de estudos.</p>
+                </div>
+
+                <label class="switch">
+                    <input type="checkbox">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </section>
+
+
+        <h2 class="inicio-tit">Conta e segurança</h2>
+        <section class="config-secao">
+            <div class="config-opcao">
+
+                <div>
+                    <h3>Senha</h3>
+                    <p>Altere a senha utilizada para acessar sua conta.</p>
+                </div>
+
+                <button class="botao-config">
+                    Alterar senha
+                </button>
+
+            </div>
+
+            <div class="config-opcao">
+
+                <div>
+                    <h3>Sair da conta</h3>
+                    <p>Encerre sua sessão atual no EstudaAí.</p>
+                </div>
+
+                <button class="botao-config sair">
+                    Sair
+                </button>
+
+            </div>
+        </section>
+
+
+        <h2 class="inicio-tit">Excluir conta</h2>
+        <section class="config-secao perigo">
+            <div class="config-opcao">
+                <div>
+                    <h3>Excluir minha conta</h3>
+                    <p>Esta ação excluirá permanentemente sua conta e seus dados.</p>
+                </div>
+
+                <button class="botao-excluir">
+                    Excluir conta
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <ul>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+        <p>&copy;2026 Estuda Aí - Todos os direitos reservados.</p>
+        <br>
+    </footer>
+
+</body>
+
+</html>
