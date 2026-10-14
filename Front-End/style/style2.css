@@ -228,9 +228,42 @@ footer{
         width: 100px;
         height: auto;
     }
-
-
 /*=============================================================
+===========================TELA EXPLORAR=========================
+===============================================================*/
+
+.mais-proc{
+    margin-top: 2rem;
+}
+
+.proc-cards{
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    overflow-x: auto;
+    margin-top: 2rem;
+}
+
+.proc-card{
+    background-color: var(--cor-fundo);
+    color: var(--cor-branco);
+    text-align: center;
+    border: 1px solid var(--cor-preto);
+    border-radius: 10px;
+    padding: 1rem;
+    min-width: 250px;
+    flex-shrink: 0;
+}
+
+.proc-card a{
+    color: var(--cor-branco);
+}
+
+.proc-card img{
+    width: 100px;
+    height: auto;
+}
+    /*=============================================================
 ===========================TELA CONFIG=========================
 ===============================================================*/
 
