@@ -263,6 +263,73 @@ footer{
     width: 100px;
     height: auto;
 }
+
+
+
+/*=============================================================
+===========================TELA PROGRESSO=========================
+===============================================================*/
+.aba-progresso{
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    overflow-x: auto;
+    margin-top: 2rem;
+    justify-content: space-between;
+}
+.progresso-cards{
+    background-color: var(--cor-fundo);
+    color: var(--cor-branco);
+    border: 1px solid var(--cor-preto);
+    border-radius: 10px;
+    padding: 1rem;
+    min-width: 0px;
+    min-height: 200px;
+    flex-shrink: 0;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+    .progresso-cards a{
+        color: var(--cor-branco);
+    }
+
+    .progresso-cards img {
+        width: 90px;
+        height: 90px;
+        object-fit: contain;
+        margin-bottom: 10px;
+        flex-shrink: 0;
+    }
+
+.progresso {
+    width: 100%;
+    height: 12px;
+    gap: 5px;
+    background-color: var(--cor-cinza-claro);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: auto;
+
+    border: 1px solid var(--cor-preto);
+}
+
+.barra {
+    width: 10%;
+    height: 100%;
+    background-color: var(--cor-primaria);
+    border-radius: 10px;
+}
+    .barra-progresso-geral {
+        width: 10%;
+        height: 100%;
+        background-color: var(--cor-primaria);
+        border-radius: 10px;
+    }
+
     /*=============================================================
 ===========================TELA CONFIG=========================
 ===============================================================*/
@@ -451,82 +518,27 @@ footer{
 
     border: transparent;
 }
+
 main,
 footer {
     margin-left: 240px;
 }
 
-    footer{
-        padding: 20px 0px 0px 0px;
-        background-color: var(--cor-fundo);
-        color: var(--cor-branco);
-    }
-
-        footer ul {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-            color: var(--cor-branco);
-            }
-        footer a{
-            color: var(--cor-primaria);
-        }
-
-/*=============================================================
-===========================TELA PROGRESSO=========================
-===============================================================*/
-.aba-progresso{
-    display: flex;
-    flex-direction: row;
-    gap: 1rem;
-    overflow-x: auto;
-    margin-top: 2rem;
-}
-.progresso-cards{
+footer{
+    padding: 20px 0px 0px 0px;
     background-color: var(--cor-fundo);
     color: var(--cor-branco);
-    text-align: center;
-    border: 1px solid var(--cor-preto);
-    border-radius: 10px;
-    padding: 1rem;
-    min-width: 250px;
-    flex-shrink: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+}
+footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    color: var(--cor-branco);
+}
+footer a{
+    color: var(--cor-primaria);
 }
 
-    .progresso-cards a{
-        color: var(--cor-branco);
-    }
-
-    .progresso-cards img{
-        width: 100px;
-        height: auto;
-    }
-.progresso {
-    width: 100%;
-    height: 12px;
-    gap: 5px;
-    background-color: var(--cor-cinza-claro);
-    border-radius: 10px;
-    overflow: hidden;
-
-    border: 1px solid var(--cor-preto);
-}
-
-.barra {
-    width: 10%;
-    height: 100%;
-    background-color: var(--cor-primaria);
-    border-radius: 10px;
-}
-    .barra-progresso-geral {
-        width: 10%;
-        height: 100%;
-        background-color: var(--cor-primaria);
-        border-radius: 10px;
-    }
 
 
 
@@ -535,21 +547,7 @@ footer {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+        
 @media (max-width: 960px) {
 
     .sidebar {
