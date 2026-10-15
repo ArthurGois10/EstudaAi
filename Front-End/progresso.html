@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/estudai.png">
+    <title>Estuda Aí - Progresso</title>
+    <!--FONTE MONTSERRAT BOLD-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+
+    <!--FONTE MONTSERRAT MEDIUM-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style/style2.css">
+</head>
+
+<body>
+    <header>
+        <aside class="sidebar">
+            <div class="logo-titulo">
+                <img src="images/estudai.png" alt="Logo Estuda Aí" class="logo">
+            </div>
+            
+            <div class="textos-sidebar">
+                <a href="dashboard.html" class="item-sidebar">
+                    <img src="images/inicio.png">
+                    Início
+                </a>
+                
+                <a href="busca.html" class="item-sidebar">
+                    <img src="images/explorar.png">
+                    Explorar
+                </a>
+                
+                <a href="meuscont.html" class="item-sidebar">
+                    <img src="images/meusconteudos.png">
+                    Meus conteúdos
+                </a>
+
+                <a href="progresso.html" class="item-atual">
+                    <img src="images/favoritos.png">
+                    Progresso
+                </a>
+                
+                <a href="anotacao.html" class="item-sidebar">
+                    <img src="images/avaliacoes.png">
+                    Anotações
+                </a>
+
+                <a href="exercicios.html" class="item-sidebar">
+                    <img src="images/simulados.png">
+                    Exercícios
+                </a>
+
+                <a href="agenda.html" class="item-sidebar">
+                    <img src="images/agenda.png">
+                    Agenda
+                </a>
+
+                <a href="config.html" class="item-sidebar">
+                    <img src="images/config.png">
+                    Configurações
+                </a>
+            </div>
+        </aside>
+    </header>
+
+    <main>
+        
+        <h1>Olá, Usuário! 👋</h1>
+        <p>Acompanhe sua evolução e veja o quanto você já progrediu!</p>
+
+        <h2 class="inicio-tit">Seu progresso</h2>
+
+        <section class="aba-progresso">
+            <div class="progresso-cards">
+                    <img src="images/alvo.png">
+                    <h3>Progresso geral</h3>
+                    <p id="porc-progresso-geral">0%</p>
+                        <div class="progresso">
+                            <div class="barra-progresso-geral" id="barra-progresso-geral"></div>
+                        </div>
+            </div>
+
+            <div class="progresso-cards">
+                    <img src="images/livro.png">
+                    <h3>Módulos concluídos</h3>
+                    <p>70%</p>
+                        <div class="progresso">
+                            <div class="barra"></div>
+                        </div>
+            </div>
+
+            <div class="progresso-cards">
+                    <img src="images/progresso.png">
+                    <h3>Conteúdos assistidos</h3>
+                    <p>70%</p>
+                        <div class="progresso">
+                            <div class="barra"></div>
+                        </div>
+            </div>
+
+            <div class="progresso-cards">
+                    <img src="images/favoritos.png">
+                    <h3>Exercícios realizados</h3>
+                    <p>70%</p>
+                        <div class="progresso">
+                            <div class="barra"></div>
+                        </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <ul>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+        <p>&copy;2026 Estuda Aí - Todos os direitos reservados.</p>
+        <br>
+    </footer>
+
+<script src="script/progresso.js"></script>
+</body>
+
+</html>
