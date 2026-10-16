@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/estudai.png">
+    <title>Estuda Aí - Exercicios</title>
+    <!--Fonte Montserrat-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style/style2.css">
+</head>
+
+<body>
+
+    <header>
+        <aside class="sidebar">
+            <div class="logo-titulo">
+                <img src="images/estudai.png" alt="Logo Estuda Aí" class="logo">
+            </div>
+
+            <div class="textos-sidebar">
+                <a href="dashboard.html" class="item-sidebar">
+                    <img src="images/inicio.png" alt="">
+                    Início
+                </a>
+
+                <a href="busca.html" class="item-sidebar">
+                    <img src="images/explorar.png" alt="">
+                    Explorar
+                </a>
+
+                <a href="meuscont.html" class="item-sidebar">
+                    <img src="images/meusconteudos.png" alt="">
+                    Meus conteúdos
+                </a>
+
+                <a href="progresso.html" class="item-sidebar">
+                    <img src="images/favoritos.png" alt="">
+                    Progresso
+                </a>
+
+                <a href="anotacao.html" class="item-sidebar">
+                    <img src="images/avaliacoes.png" alt="">
+                    Anotações
+                </a>
+
+                <a href="exercicios.html" class="item-atual">
+                    <img src="images/simulados.png" alt="">
+                    Exercícios
+                </a>
+
+                <a href="agenda.html" class="item-sidebar">
+                    <img src="images/agenda.png" alt="">
+                    Agenda
+                </a>
+
+                <a href="config.html" class="item-sidebar">
+                    <img src="images/config.png" alt="">
+                    Configurações
+                </a>
+            </div>
+        </aside>
+    </header>
+
+    <main>
+            <h1>Olá, Usuário! 👋</h1>
+            <p>Acompanhe sua evolução e veja o quanto você já progrediu!</p>
+
+        <section class="secao-exercicios" id="lista-exercicios">
+            <h2 class="inicio-tit">Exercicios</h2>
+
+            <div id="selecionar-exercicios">
+                <label for="materia">Matéria</label>
+
+                <select id="materia">
+                    <option value="">Selecione a matéria</option>
+                    <option value="portugues">Português</option>
+                    <option value="matematica">Matemática</option>
+                    <option value="historia">História</option>
+                    <option value="geografia">Geografia</option>
+                    <option value="biologia">Biologia</option>
+                    <option value="fisica">Física</option>
+                    <option value="quimica">Química</option>
+                </select>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <ul>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+
+        <p>&copy; 2026 Estuda Aí - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="java/script.js"></script>
+</body>
+</html>

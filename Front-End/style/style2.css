@@ -329,8 +329,40 @@ footer{
         background-color: var(--cor-primaria);
         border-radius: 10px;
     }
+/*=============================================================
+===========================TELA EXERCICIOS=========================
+===============================================================*/
+    .selecionar-exercicios input,
+    .selecionar-exercicios select,
+    .select-config{
+            width: 100%;
+            padding: 10px;
 
-    /*=============================================================
+            border: 1px solid var(--cor-fundo);
+            border-radius: 8px;
+
+            background-color: var(--cor-branco);
+            color: var(--cor-preto);
+        }
+    
+    .selecionar-exercicios{
+        border: 1px solid var(--cor-fundo);
+    }
+    /*TERMINAR DESIGN*/
+    .materia{
+            width: 100%;
+            padding: 10px;
+
+            border: 1px solid var(--cor-fundo);
+            border-radius: 8px;
+
+            background-color: var(--cor-branco);
+            color: var(--cor-preto);
+        }
+
+
+
+/*=============================================================
 ===========================TELA CONFIG=========================
 ===============================================================*/
 
