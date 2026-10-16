@@ -24,7 +24,7 @@
     --cor-cinza-claro: #F3F4F6;
     
     /*Fontes*/
-    --font-1: "Inter", sans-serif;
+    --font-1: "Montserrat", sans-serif;
 }
 
 /*==============Geral==============*/
@@ -324,7 +324,7 @@ footer{
     border-radius: 10px;
 }
     .barra-progresso-geral {
-        width: 10%;
+        width: 0%;
         height: 100%;
         background-color: var(--cor-primaria);
         border-radius: 10px;
