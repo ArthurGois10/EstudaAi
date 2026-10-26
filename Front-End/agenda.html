@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/estudai.png">
+    <title>Estuda Aí - Agenda</title>
+    <!--FONTE MONTSERRAT BOLD-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+
+    <!--FONTE MONTSERRAT MEDIUM-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style/style2.css">
+</head>
+
+<body>
+    <header>
+        <aside class="sidebar">
+            <div class="logo-titulo">
+                <img src="images/estudai.png" alt="Logo Estuda Aí" class="logo">
+            </div>
+            
+            <div class="textos-sidebar">
+                <a href="dashboard.html" class="item-sidebar">
+                    <img src="images/inicio.png">
+                    Início
+                </a>
+                
+                <a href="busca.html" class="item-sidebar">
+                    <img src="images/explorar.png">
+                    Explorar
+                </a>
+                
+                <a href="meuscont.html" class="item-sidebar">
+                    <img src="images/meusconteudos.png">
+                    Meus conteúdos
+                </a>
+
+                <a href="progresso.html" class="item-sidebar">
+                    <img src="images/favoritos.png">
+                    Progresso
+                </a>
+                
+                <a href="anotacao.html" class="item-sidebar">
+                    <img src="images/avaliacoes.png">
+                    Anotações
+                </a>
+
+                <a href="exercicios.html" class="item-sidebar">
+                    <img src="images/simulados.png">
+                    Exercícios
+                </a>
+
+                <a href="agenda.html" class="item-atual">
+                    <img src="images/agenda.png">
+                    Agenda
+                </a>
+
+                <a href="config.html" class="item-sidebar">
+                    <img src="images/config.png">
+                    Configurações
+                </a>
+            </div>
+        </aside>
+    </header>
+
+    <main>
+        <h1>Minha agenda</h1>
+        <p>Organize suas atividades e planeje seus estudos.</p>
+
+        <section class="agenda-secao" aria-labelledby="titulo-nova-atividade">
+            <h2 id="titulo-nova-atividade" class="inicio-tit">
+                Nova atividade
+            </h2>
+
+            <form id="form-agenda">
+                <div class="agenda-campos">
+                    <div class="campo-agenda">
+                        <label for="titulo-atividade">Atividade:</label>
+                        <input
+                            type="text"
+                            id="titulo-atividade"
+                            placeholder="Ex.: Revisar equações"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo-agenda">
+                        <label for="materia-atividade">Matéria:</label>
+                        <input
+                            type="text"
+                            id="materia-atividade"
+                            placeholder="Ex.: Matemática"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo-agenda">
+                        <label for="data-atividade">Data:</label>
+                        <input
+                            type="date"
+                            id="data-atividade"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo-agenda">
+                        <label for="hora-atividade">Horário (opcional):</label>
+                        <input
+                            type="time"
+                            id="hora-atividade"
+                        >
+                    </div>
+                </div>
+
+                <button type="submit" class="botao-salvar">
+                    Adicionar atividade
+                </button>
+
+                <p id="mensagem-agenda" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section class="agenda-secao" aria-labelledby="titulo-calendario">
+            <h2 id="titulo-calendario" class="inicio-tit">
+                Calendário de atividades
+            </h2>
+
+            <div class="calendario-controles">
+                <button
+                    type="button"
+                    id="mes-anterior"
+                    aria-label="Mostrar mês anterior"
+                >
+                    Anterior
+                </button>
+
+                <h3 id="mes-calendario" aria-live="polite"></h3>
+
+                <button
+                    type="button"
+                    id="mes-proximo"
+                    aria-label="Mostrar próximo mês"
+                >
+                    Próximo
+                </button>
+
+                <button type="button" id="calendario-hoje">
+                    Hoje
+                </button>
+            </div>
+
+            <div class="calendario-rolagem">
+                <div class="calendario">
+                    <div class="calendario-semana">
+                        <abbr title="Domingo">DOM</abbr>
+                        <abbr title="Segunda-feira">SEG</abbr>
+                        <abbr title="Terça-feira">TER</abbr>
+                        <abbr title="Quarta-feira">QUA</abbr>
+                        <abbr title="Quinta-feira">QUI</abbr>
+                        <abbr title="Sexta-feira">SEX</abbr>
+                        <abbr title="Sábado">SÁB</abbr>
+                    </div>
+
+                    <div id="dias-calendario" class="calendario-dias"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <ul>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+        <p>&copy;2026 Estuda Aí - Todos os direitos reservados.</p>
+        <br>
+    </footer>
+    
+    <script src="java/agenda.js"></script>
+</body>
+
+</html>
