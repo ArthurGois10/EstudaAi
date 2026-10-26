@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="images/estudai.png">
-    <title>Estuda Aí - Exercicios</title>
+    <title>Estuda Aí - Exercícios</title>
     <!--Fonte Montserrat-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="style/style2.css">
 </head>
 
-<body>
+<body class="pagina-exercicios">
 
     <header>
         <aside class="sidebar">
@@ -48,7 +48,7 @@
                     Anotações
                 </a>
 
-                <a href="exercicios.html" class="item-atual">
+                <a href="exercicios.html" class="item-atual" aria-current="page">
                     <img src="images/simulados.png" alt="">
                     Exercícios
                 </a>
@@ -66,28 +66,64 @@
         </aside>
     </header>
 
-    <main>
-            <h1>Olá, Usuário! 👋</h1>
-            <p>Acompanhe sua evolução e veja o quanto você já progrediu!</p>
-
-        <section class="secao-exercicios" id="lista-exercicios">
-            <h2 class="inicio-tit">Exercicios</h2>
-
-            <div id="selecionar-exercicios">
-                <label for="materia">Matéria</label>
-
-                <select id="materia">
-                    <option value="">Selecione a matéria</option>
-                    <option value="portugues">Português</option>
-                    <option value="matematica">Matemática</option>
-                    <option value="historia">História</option>
-                    <option value="geografia">Geografia</option>
-                    <option value="biologia">Biologia</option>
-                    <option value="fisica">Física</option>
-                    <option value="quimica">Química</option>
-                </select>
+    <main class="exercicios-main">
+        <div class="exercicios-container">
+            <div class="exercicios-intro">
+                <h1>Exercícios</h1>
+                <p>Escolha uma matéria e um assunto para praticar o que aprendeu.</p>
             </div>
-        </section>
+
+            <section class="secao-exercicios" id="lista-exercicios" aria-label="Exercícios">
+                <div id="selecionar-exercicios" class="exercicios-filtros">
+                    <div class="exercicios-campo">
+                        <label for="materia">Matéria</label>
+
+                        <select id="materia">
+                            <option value="">Selecione a matéria</option>
+                            <option value="portugues">Português</option>
+                            <option value="matematica">Matemática</option>
+                            <option value="historia">História</option>
+                            <option value="geografia">Geografia</option>
+                            <option value="biologia">Biologia</option>
+                            <option value="fisica">Física</option>
+                            <option value="quimica">Química</option>
+                        </select>
+                    </div>
+                    <div class="exercicios-campo">
+                        <label for="assunto">Assunto</label>
+
+                        <select id="assunto" disabled>
+                            <option value="">Selecione uma matéria primeiro</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="exercicios-card">
+                    <div id="estado-exercicios" class="exercicios-estado">
+                        <h2 id="titulo-estado">Escolha por onde começar</h2>
+                        <p id="descricao-estado">Selecione a matéria e o assunto acima para encontrar suas questões.</p>
+                    </div>
+
+                    <form id="form-questao" hidden>
+                        <span id="contador-questao" class="questao-contador"></span>
+                        <progress id="progresso-questoes" value="0" max="1" aria-label="Questões respondidas"></progress>
+                        <fieldset>
+                            <legend id="enunciado-questao" tabindex="-1"></legend>
+                            <div id="alternativas-questao"></div>
+                        </fieldset>
+
+                        <p id="mensagem-questao" aria-live="polite" aria-atomic="true"></p>
+
+                        <div class="questao-botoes">
+                            <button type="submit" id="botao-responder">Conferir resposta</button>
+                            <button type="button" id="botao-proxima" hidden>
+                                Próxima questão
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </div>
     </main>
 
     <footer>
@@ -98,6 +134,6 @@
         <p>&copy; 2026 Estuda Aí - Todos os direitos reservados.</p>
     </footer>
 
-    <script src="java/script.js"></script>
+    <script src="java/exercicios.js"></script>
 </body>
 </html>

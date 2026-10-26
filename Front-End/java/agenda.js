@@ -2,16 +2,11 @@ const formulario = document.getElementById("form-agenda");
 const tituloMes = document.getElementById("mes-calendario");
 const grade = document.getElementById("dias-calendario");
 const mensagem = document.getElementById("mensagem-agenda");
-
 const CHAVE_AGENDA = "estudaai-agenda";
 const atividades = carregarAtividades();
 
 const agora = new Date();
-let mesExibido = new Date(
-    agora.getFullYear(),
-    agora.getMonth(),
-    1
-);
+let mesExibido = new Date(agora.getFullYear(), agora.getMonth(), 1);
 
 function carregarAtividades() {
     try {
@@ -21,37 +16,24 @@ function carregarAtividades() {
 
         const dados = JSON.parse(salvo);
 
-        if (!Array.isArray(dados)) {
-            throw new Error("Formato inválido.");
-        }
+        if (!Array.isArray(dados)) {throw new Error("Formato inválido.");}
 
-        return dados.filter(atividade =>
-            atividade &&
-            typeof atividade.titulo === "string" &&
-            typeof atividade.materia === "string" &&
-            typeof atividade.data === "string" &&
-            typeof atividade.hora === "string" &&
-            typeof atividade.concluida === "boolean"
-        );
-    } catch {
-        mensagem.textContent =
-            "Não foi possível carregar as atividades salvas.";
+        return dados.filter(atividade => atividade && typeof atividade.titulo === "string" && typeof atividade.materia === "string" && typeof atividade.data === "string" && typeof atividade.hora === "string" && typeof atividade.concluida === "boolean");
+    } 
+    catch { 
+        mensagem.textContent = "Não foi possível carregar as atividades salvas."; 
         return [];
     }
 }
 
 function salvarAtividades() {
     try {
-        localStorage.setItem(
-            CHAVE_AGENDA,
-            JSON.stringify(atividades)
-        );
-
+        localStorage.setItem(CHAVE_AGENDA, JSON.stringify(atividades));
         mensagem.textContent = "";
         return true;
-    } catch {
-        mensagem.textContent =
-            "Não foi possível salvar as atividades.";
+    } 
+    catch {
+        mensagem.textContent = "Não foi possível salvar as atividades.";
         return false;
     }
 }
@@ -125,28 +107,15 @@ function renderizarCalendario() {
             botao.className = "calendario-atividade";
 
             botao.textContent =
-                (atividade.hora ? atividade.hora + " " : "") +
-                atividade.titulo;
+                (atividade.hora ? atividade.hora + " " : "") + atividade.titulo;
 
-            botao.title =
-                atividade.materia + " - " + atividade.titulo;
+            botao.title = atividade.materia + " - " + atividade.titulo;
 
-            botao.setAttribute(
-                "aria-label",
-                botao.textContent + "; " +
-                atividade.materia + "; " +
-                data.toLocaleDateString("pt-BR")
-            );
+            botao.setAttribute("aria-label", botao.textContent + "; " + atividade.materia + "; " + data.toLocaleDateString("pt-BR"));
 
-            botao.setAttribute(
-                "aria-pressed",
-                String(atividade.concluida)
-            );
+            botao.setAttribute("aria-pressed", String(atividade.concluida));
 
-            botao.classList.toggle(
-                "concluida",
-                atividade.concluida
-            );
+            botao.classList.toggle("concluida", atividade.concluida);
 
             botao.addEventListener("click", function () {
                 atividade.concluida = !atividade.concluida;
@@ -156,15 +125,9 @@ function renderizarCalendario() {
                     return;
                 }
 
-                botao.classList.toggle(
-                    "concluida",
-                    atividade.concluida
-                );
+                botao.classList.toggle("concluida", atividade.concluida);
 
-                botao.setAttribute(
-                    "aria-pressed",
-                    String(atividade.concluida)
-                );
+                botao.setAttribute("aria-pressed", String(atividade.concluida));
             });
 
             celula.append(botao);
@@ -178,25 +141,16 @@ function renderizarCalendario() {
 formulario.addEventListener("submit", function (evento) {
     evento.preventDefault();
 
-    const titulo = document.getElementById(
-        "titulo-atividade"
-    ).value.trim();
+    const titulo = document.getElementById("titulo-atividade").value.trim();
 
-    const materia = document.getElementById(
-        "materia-atividade"
-    ).value.trim();
+    const materia = document.getElementById("materia-atividade").value.trim();
 
-    const data = document.getElementById(
-        "data-atividade"
-    ).value;
+    const data = document.getElementById("data-atividade").value;
 
-    const hora = document.getElementById(
-        "hora-atividade"
-    ).value;
+    const hora = document.getElementById("hora-atividade").value;
 
     if (!titulo || !materia || !data) {
-        mensagem.textContent =
-            "Preencha atividade, matéria e data.";
+        mensagem.textContent ="Preencha atividade, matéria e data.";
         return;
     }
 
