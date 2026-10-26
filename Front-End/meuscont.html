@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/estudai.png">
+    <title>Estuda Aí - Meus conteúdos</title>
+    <!--FONTE MONTSERRAT BOLD-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+
+    <!--FONTE MONTSERRAT MEDIUM-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style/style2.css">
+</head>
+
+<body>
+    <header>
+        <aside class="sidebar">
+            <div class="logo-titulo">
+                <img src="images/estudai.png" alt="Logo Estuda Aí" class="logo">
+            </div>
+
+            <div class="textos-sidebar">
+                <a href="dashboard.html" class="item-sidebar">
+                    <img src="images/inicio.png" alt="">
+                    Início
+                </a>
+
+                <a href="busca.html" class="item-sidebar">
+                    <img src="images/explorar.png" alt="">
+                    Explorar
+                </a>
+
+                <a href="meuscont.html" class="item-atual">
+                    <img src="images/meusconteudos.png" alt="">
+                    Meus conteúdos
+                </a>
+
+                <a href="progresso.html" class="item-sidebar">
+                    <img src="images/favoritos.png" alt="">
+                    Progresso
+                </a>
+
+                <a href="anotacao.html" class="item-sidebar">
+                    <img src="images/avaliacoes.png" alt="">
+                    Anotações
+                </a>
+
+                <a href="exercicios.html" class="item-sidebar">
+                    <img src="images/simulados.png" alt="">
+                    Exercícios
+                </a>
+
+                <a href="agenda.html" class="item-sidebar">
+                    <img src="images/agenda.png" alt="">
+                    Agenda
+                </a>
+
+                <a href="config.html" class="item-sidebar">
+                    <img src="images/config.png" alt="">
+                    Configurações
+                </a>
+            </div>
+        </aside>
+    </header>
+
+    <main>
+        <h1>Minha biblioteca</h1>
+        <p>Seus materiais, organizados do seu jeito.</p>
+
+        <section class="biblioteca-filtros">
+            <input
+                type="search"
+                id="busca-conteudos"
+                class="campo-busca"
+                placeholder="Buscar nos meus conteúdos..."
+                aria-label="Buscar conteúdos"
+            >
+
+            <select id="filtro-conteudos" class="select-config" aria-label="Filtrar conteúdos">
+                <option value="todos">Todos os materiais</option>
+                <option value="pdf">PDFs</option>
+                <option value="anotacao">Anotações</option>
+                <option value="exercicio">Exercícios</option>
+                <option value="video">Vídeos</option>
+            </select>
+        </section>
+
+        <section class="biblioteca-secao">
+            <h2 class="inicio-tit">Continue de onde parou</h2>
+
+            <div class="retomar">
+                <img src="images/matematica.png" alt="Fundamentos de Robótica">
+
+                <div class="retomar-info">
+                    <span class="etiqueta">Continue de onde parou</span>
+                    <h3>Fundamentos de Robótica</h3>
+
+                    <div class="progresso">
+                        <div class="barra-progresso-geral" id="barra-retomar"></div>
+                    </div>
+                    <span class="progresso-texto" id="porc-retomar">65% concluído</span>
+                </div>
+
+                <a class="botao-salvar" href="#">Continuar estudando</a>
+            </div>
+        </section>
+
+        <section class="biblioteca-secao">
+            <h2 class="inicio-tit">Adicionados recentemente</h2>
+
+            <div class="lista-materiais">
+                <article class="material">
+                    <div class="arquivo pdf">PDF</div>
+                    <div class="detalhes">
+                        <h3>Matrizes de transformação</h3>
+                        <p>Robótica · PDF · há 2 dias</p>
+                    </div>
+                    <button class="opcoes" aria-label="Mais opções">⋮</button>
+                </article>
+
+                <article class="material">
+                    <div class="arquivo codigo">&lt;/&gt;</div>
+                    <div class="detalhes">
+                        <h3>Ponteiros em C</h3>
+                        <p>Programação · Anotações · há 4 dias</p>
+                    </div>
+                    <button class="opcoes" aria-label="Mais opções">⋮</button>
+                </article>
+
+                <article class="material">
+                    <div class="arquivo nota">▤</div>
+                    <div class="detalhes">
+                        <h3>Leis de Newton</h3>
+                        <p>Física · Exercícios · há 1 semana</p>
+                    </div>
+                    <button class="opcoes" aria-label="Mais opções">⋮</button>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <ul>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+        <p>&copy;2026 Estuda Aí - Todos os direitos reservados.</p>
+        <br>
+    </footer>
+
+    <script src="java/script.js"></script>
+</body>
+
+</html>
