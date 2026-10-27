@@ -330,6 +330,27 @@ footer{
         border-radius: 10px;
     }
 /*=============================================================
+===========================TELA ANOTAÇÕES=========================
+===============================================================*/
+.ini-anotacao{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 1.5rem;
+}
+
+.botao-anotacao{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 10px;
+    background-color: var(--cor-primaria);
+    border-radius: 20px;
+    color: var(--cor-branco);
+}
+
+/*=============================================================
 ===========================TELA EXERCICIOS=========================
 ===============================================================*/
     .pagina-exercicios {
