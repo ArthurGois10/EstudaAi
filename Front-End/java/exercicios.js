@@ -172,6 +172,12 @@ function mostrarQuestao() {
 
     const lista = questoes[selectAssunto.value];
 
+    if (!lista) {
+        formQuestao.hidden = true;
+        mostrarEstado("Em breve!", "Ainda não há questões para este assunto.");
+        return;
+    }
+
     if (indiceQuestao >= lista.length) {
         formQuestao.hidden = true;
         mostrarEstado("Prática concluída!", "Você respondeu todas as questões deste assunto. Escolha outro assunto para continuar praticando.");
