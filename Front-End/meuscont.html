@@ -17,6 +17,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style/style2.css">
+    <link rel="stylesheet" href="style/tema-escuro.css">
+    <script src="java/tema.js"></script>
 </head>
 
 <body>
@@ -108,15 +110,16 @@
                     <span class="progresso-texto" id="porc-retomar">65% concluído</span>
                 </div>
 
-                <a class="botao-salvar" href="#">Continuar estudando</a>
+                <a class="botao-salvar" href="exercicios.html">Continuar estudando</a>
             </div>
         </section>
 
         <section class="biblioteca-secao">
             <h2 class="inicio-tit">Adicionados recentemente</h2>
+            <p class="contador-anotacoes" id="contador-materiais" aria-live="polite"></p>
 
-            <div class="lista-materiais">
-                <article class="material">
+            <div class="lista-materiais" id="lista-materiais">
+                <article class="material" data-tipo="pdf">
                     <div class="arquivo pdf">PDF</div>
                     <div class="detalhes">
                         <h3>Matrizes de transformação</h3>
@@ -125,7 +128,7 @@
                     <button class="opcoes" aria-label="Mais opções">⋮</button>
                 </article>
 
-                <article class="material">
+                <article class="material" data-tipo="anotacao">
                     <div class="arquivo codigo">&lt;/&gt;</div>
                     <div class="detalhes">
                         <h3>Ponteiros em C</h3>
@@ -134,7 +137,7 @@
                     <button class="opcoes" aria-label="Mais opções">⋮</button>
                 </article>
 
-                <article class="material">
+                <article class="material" data-tipo="exercicio">
                     <div class="arquivo nota">▤</div>
                     <div class="detalhes">
                         <h3>Leis de Newton</h3>
@@ -142,7 +145,27 @@
                     </div>
                     <button class="opcoes" aria-label="Mais opções">⋮</button>
                 </article>
+
+                <article class="material" data-tipo="video">
+                    <div class="arquivo video">▶</div>
+                    <div class="detalhes">
+                        <h3>Introdução às frações</h3>
+                        <p>Matemática · Vídeo · há 1 semana</p>
+                    </div>
+                    <button class="opcoes" aria-label="Mais opções">⋮</button>
+                </article>
+
+                <article class="material" data-tipo="pdf">
+                    <div class="arquivo pdf">PDF</div>
+                    <div class="detalhes">
+                        <h3>Tabela periódica resumida</h3>
+                        <p>Química · PDF · há 2 semanas</p>
+                    </div>
+                    <button class="opcoes" aria-label="Mais opções">⋮</button>
+                </article>
             </div>
+
+            <p class="anotacoes-vazio" id="materiais-vazio" hidden>Nenhum material encontrado para essa busca.</p>
         </section>
     </main>
 
@@ -154,7 +177,7 @@
         <br>
     </footer>
 
-    <script src="java/script.js"></script>
+    <script src="java/meuscont.js"></script>
 </body>
 
 </html>

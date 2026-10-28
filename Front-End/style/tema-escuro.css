@@ -1,0 +1,131 @@
+:root{
+    --cor-branco: #e5e7eb;
+    --cor-cinza: #9ca3af;
+}
+.tema-escuro body,
+.tema-escuro .pagina-exercicios {
+    background-color: var(--cor-extra);
+    color: var(--cor-branco);
+}
+
+/*Títulos e textos */
+.tema-escuro .inicio-tit,
+.tema-escuro .inicio-tit2,
+.tema-escuro .conteudos-cards2,
+.tema-escuro .conteudos-cards2 a,
+.tema-escuro .calendario-semana {
+    color: var(--cor-branco);
+}
+
+.tema-escuro .exercicios-intro p,
+.tema-escuro .exercicios-estado p {
+    color: var(--cor-cinza);
+}
+
+/* Cards e caixas*/
+.tema-escuro .conteudos-cards2,
+.tema-escuro .progresso,
+.tema-escuro .config-secao,
+.tema-escuro .exercicios-filtros,
+.tema-escuro .exercicios-card {
+    background-color: var(--cor-fundo);
+    border-color: #1f2a3c;
+}
+
+/*Formulário*/
+.tema-escuro input,
+.tema-escuro select,
+.tema-escuro .materia-config,
+.tema-escuro .calendario-controles button {
+    background-color: #111c2e;
+    color: var(--cor-branco);
+    border-color: #334155;
+}
+.tema-escuro .exercicios-campo select:disabled,
+.tema-escuro .questao-botoes button:disabled {
+    background-color: #1f2a3c;
+    color: #6b7280;
+}
+
+/*Exercícios*/
+.tema-escuro .alternativa:hover {
+    background-color: #111c2e;
+}
+.tema-escuro .alternativa.correta,
+.tema-escuro #mensagem-questao.acerto {
+    background-color: #052e16;
+    color: #86efac;
+}
+.tema-escuro .alternativa.incorreta,
+.tema-escuro #mensagem-questao.erro {
+    background-color: #450a0a;
+    color: #fca5a5;
+}
+.tema-escuro .questao-contador {
+    background-color: #172554;
+}
+
+/*Agenda */
+.tema-escuro .calendario-dias {
+    background-color: #1f2a3c;
+    border-color: #1f2a3c;
+}
+.tema-escuro .calendario-dia {
+    background-color: var(--cor-fundo);
+}
+.tema-escuro .calendario-dia.fora-mes {
+    background-color: #050d18;
+    color: #4b5563;
+}
+.tema-escuro .calendario-dia.hoje,
+.tema-escuro .calendario-atividade {
+    background-color: #172554;
+    color: #bfdbfe;
+}
+.tema-escuro .calendario-atividade.concluida {
+    background-color: #1f2a3c;
+    color: #6b7280;
+}
+
+/*icones pretos dos cards de disciplina ficam brancos*/
+.tema-escuro .conteudos-cards2 img {
+    filter: invert(1);
+}
+
+/*Botões escuros que ficaria da mesma cor do card */
+.tema-escuro .botao-config {
+    border: 1px solid #334155;
+}
+
+/*Progresso*/
+.tema-escuro .desempenho-item,
+.tema-escuro .resumo-card {
+    background-color: var(--cor-fundo);
+    color: var(--cor-branco);
+}
+
+/*Anotações e meus conteudos*/
+.tema-escuro .anotacao-form,
+.tema-escuro .anotacao-card {
+    background-color: var(--cor-fundo);
+    color: var(--cor-branco);
+}
+.tema-escuro textarea {
+    background-color: #111c2e;
+    color: var(--cor-branco);
+    border-color: #334155;
+}
+.tema-escuro .etiqueta {
+    background-color: #172554;
+    color: #bfdbfe;
+}
+.tema-escuro .anotacoes-vazio {
+    border-color: #1f2a3c;
+}
+.tema-escuro .material {
+    background-color: var(--cor-fundo);
+    color: var(--cor-branco);
+}
+.tema-escuro .retomar {
+    border: 1px solid #1f2a3c;
+}

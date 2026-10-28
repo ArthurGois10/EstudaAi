@@ -330,6 +330,27 @@ footer{
         border-radius: 10px;
     }
 /*=============================================================
+===========================TELA ANOTAÇÕES=========================
+===============================================================*/
+.ini-anotacao{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 1.5rem;
+}
+
+.botao-anotacao{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 10px;
+    background-color: var(--cor-primaria);
+    border-radius: 20px;
+    color: var(--cor-branco);
+}
+
+/*=============================================================
 ===========================TELA EXERCICIOS=========================
 ===============================================================*/
     .pagina-exercicios {
@@ -985,5 +1006,409 @@ footer {
     #mes-calendario {
         flex-basis: 100%;
         order: -1;
+    }
+}
+
+/*=============================================================
+================TELA CONFIG (JavaScript)======================
+===============================================================*/
+.mensagem-config{
+    margin-top: 10px;
+    font-weight: 600;
+}
+    .config-secao .mensagem-config.sucesso{
+        color: var(--cor-sucesso);
+    }
+    .config-secao .mensagem-config.erro{
+        color: var(--cor-erro);
+    }
+
+.form-senha{
+    display: grid;
+    gap: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--cor-fundo);
+}
+    .form-senha[hidden]{
+        display: none;
+    }
+    .form-senha .botao-salvar{
+        margin-top: 0;
+        justify-self: start;
+    }
+
+/*O botão Sair agora é um link para a tela de logout*/
+a.botao-config{
+    display: inline-block;
+}
+
+/*=============================================================
+==========TELA PROGRESSO (dados dos Exercícios)================
+===============================================================*/
+.progresso-detalhe{
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+    opacity: 0.8;
+}
+
+.desempenho-legenda{
+    margin-top: 0.5rem;
+    color: var(--cor-cinza);
+}
+
+.lista-desempenho{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.desempenho-item{
+    background-color: var(--cor-cinza-claro);
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+}
+    .desempenho-topo{
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        margin-bottom: 10px;
+        font-size: 0.9rem;
+    }
+    .desempenho-item .barra{
+        transition: width 0.6s;
+    }
+
+.desempenho-vazio{
+    color: var(--cor-cinza);
+}
+
+.resumo-card{
+    background-color: var(--cor-cinza-claro);
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+
+@media (max-width: 960px) {
+    .aba-progresso{
+        flex-direction: column;
+    }
+}
+
+/*=============================================================
+=========BUSCA E ETIQUETAS (Anotações e Meus conteúdos)=========
+===============================================================*/
+.anotacoes-filtros,
+.biblioteca-filtros{
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+    .anotacoes-filtros .select-config,
+    .biblioteca-filtros .select-config{
+        width: auto;
+        min-width: 200px;
+    }
+
+.campo-busca{
+    flex: 1;
+    min-width: 0;
+    padding: 10px 14px;
+    border: 1px solid var(--cor-fundo);
+    border-radius: 8px;
+    background-color: var(--cor-branco);
+    color: var(--cor-preto);
+    font-size: 1rem;
+}
+    .campo-busca:focus-visible,
+    .anotacao-form textarea:focus-visible{
+        outline: 2px solid var(--cor-primaria);
+        outline-offset: 2px;
+    }
+
+.etiqueta{
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 20px;
+    background-color: #eef4ff;
+    color: var(--cor-primaria);
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+/*=============================================================
+====================TELA ANOTAÇÕES (JavaScript)=================
+===============================================================*/
+.botao-anotacao{
+    border: none;
+    padding: 10px 18px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+    .botao-anotacao:hover{
+        background-color: var(--cor-secundaria);
+    }
+
+.anotacao-form{
+    display: grid;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    padding: 1.5rem;
+    background-color: var(--cor-cinza-claro);
+    border: 2px solid var(--cor-primaria);
+    border-radius: 10px;
+}
+    .anotacao-form[hidden]{
+        display: none;
+    }
+
+.anotacao-linha{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1rem;
+}
+
+.anotacao-form textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--cor-fundo);
+    border-radius: 8px;
+    background-color: var(--cor-branco);
+    color: var(--cor-preto);
+    resize: vertical;
+}
+
+.anotacao-botoes{
+    display: flex;
+    gap: 10px;
+}
+    .anotacao-botoes .botao-salvar{
+        margin-top: 0;
+    }
+
+.botao-cancelar{
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-weight: 600;
+    border: 1px solid var(--cor-cinza);
+    background-color: transparent;
+    color: inherit;
+}
+
+.contador-anotacoes{
+    margin-top: 1rem;
+    color: var(--cor-cinza);
+    font-size: 0.9rem;
+}
+
+.lista-anotacoes{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.anotacao-card{
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1.25rem;
+    background-color: var(--cor-cinza-claro);
+    border-radius: 10px;
+    border-top: 4px solid var(--cor-primaria);
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.anotacao-topo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--cor-cinza);
+}
+
+.anotacao-texto{
+    flex: 1;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.5;
+}
+
+.anotacao-acoes{
+    display: flex;
+    gap: 10px;
+}
+    .anotacao-acoes button{
+        padding: 6px 14px;
+        border-radius: 8px;
+        font-weight: 600;
+        border: none;
+    }
+
+.anotacoes-vazio{
+    margin-top: 2rem;
+    padding: 2rem;
+    text-align: center;
+    color: var(--cor-cinza);
+    border: 2px dashed var(--cor-cinza-claro);
+    border-radius: 10px;
+}
+
+@media (max-width: 640px) {
+    .ini-anotacao{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .anotacoes-filtros,
+    .biblioteca-filtros,
+    .anotacao-linha{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .anotacoes-filtros .select-config,
+    .biblioteca-filtros .select-config{
+        width: 100%;
+    }
+}
+
+/*=============================================================
+=====================TELA MEUS CONTEÚDOS========================
+===============================================================*/
+.biblioteca-secao{
+    margin-top: 1rem;
+}
+
+/*Continue de onde parou*/
+.retomar{
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 1rem;
+    padding: 1.5rem;
+    background-color: var(--cor-fundo);
+    color: var(--cor-branco);
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+}
+    .retomar img{
+        width: 90px;
+        height: 90px;
+        object-fit: contain;
+        flex-shrink: 0;
+    }
+    .retomar-info{
+        flex: 1;
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+        .retomar-info .progresso{
+            margin-top: 0.5rem;
+        }
+    .progresso-texto{
+        font-size: 0.85rem;
+        opacity: 0.8;
+    }
+    .retomar .botao-salvar{
+        margin-top: 0;
+        flex-shrink: 0;
+    }
+
+/*Lista de materiais*/
+.lista-materiais{
+    display: grid;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.material{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background-color: var(--cor-cinza-claro);
+    color: var(--cor-preto);
+    border-radius: 10px;
+    text-align: left;
+    transition: 0.3s;
+}
+    .material[hidden]{
+        display: none;
+    }
+    .material:hover{
+        box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+.arquivo{
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    color: var(--cor-branco);
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+    .arquivo.pdf{
+        background-color: #dc2626;
+    }
+    .arquivo.codigo{
+        background-color: var(--cor-fundo);
+    }
+    .arquivo.nota{
+        background-color: var(--cor-primaria);
+        font-size: 1.3rem;
+    }
+    .arquivo.video{
+        background-color: #7c3aed;
+    }
+
+.detalhes{
+    flex: 1;
+    min-width: 0;
+}
+    .detalhes h3{
+        font-size: 1rem;
+        overflow-wrap: anywhere;
+    }
+    .detalhes p{
+        margin-top: 4px;
+        font-size: 0.85rem;
+        color: var(--cor-cinza);
+    }
+
+.opcoes{
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    border: none;
+    border-radius: 50%;
+    background-color: transparent;
+    color: inherit;
+    font-size: 1.2rem;
+}
+    .opcoes:hover{
+        background-color: rgba(0, 0, 0, 0.1);
+    }
+
+@media (max-width: 640px) {
+    .retomar{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .retomar .botao-salvar{
+        width: 100%;
     }
 }

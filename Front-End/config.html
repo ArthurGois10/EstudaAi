@@ -17,6 +17,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style/style2.css">
+    <link rel="stylesheet" href="style/tema-escuro.css">
+    <script src="java/tema.js"></script>
 </head>
 
 <body>
@@ -79,15 +81,16 @@
 
         <section class="config-secao">
             <div class="config-perfil">
-                <img src="images/alvo.png" alt="Foto de perfil" class="foto-perfil">
+                <img src="images/alvo.png" class="foto-perfil" id="foto-perfil">
 
                 <div class="config-perfil-texto">
                     <h3>Foto de perfil</h3>
                     <p>Altere a imagem da sua conta</p>
 
-                    <button class="botao-config">
+                    <button type="button" class="botao-config" id="botao-foto">
                         Alterar foto
                     </button>
+                    <input type="file" id="arquivo-foto" accept="image/*" hidden>
                 </div>
             </div>
 
@@ -114,9 +117,10 @@
                 </div>
             </div>
 
-            <button class="botao-salvar">
+            <button type="button" class="botao-salvar" id="botao-salvar-perfil">
                 Salvar alterações
             </button>
+            <p class="mensagem-config" id="mensagem-perfil" aria-live="polite"></p>
         </section>
 
         <h2 class="inicio-tit">Preferências de estudo</h2>
@@ -124,7 +128,7 @@
             <h3>Matérias de interesse</h3>
             <p>Selecione as matérias que você deseja acompanhar.</p>
 
-            <div class="materias-config">
+            <div class="materias-config" id="materias-config">
                 <label class="materia-config">
                     <input type="checkbox">
                     Programação
@@ -186,7 +190,7 @@
                 </div>
 
                 <label class="switch">
-                    <input type="checkbox" checked>
+                    <input type="checkbox" id="botao-tema">
                     <span class="slider"></span>
                 </label>
             </div>
@@ -197,10 +201,10 @@
                     <p>Escolha o tamanho dos textos da plataforma.</p>
                 </div>
 
-                <select class="select-config">
-                    <option>Pequeno</option>
-                    <option selected>Médio</option>
-                    <option>Grande</option>
+                <select class="select-config" id="tamanho-texto">
+                    <option value="pequeno">Pequeno</option>
+                    <option value="medio" selected>Médio</option>
+                    <option value="grande">Grande</option>
                 </select>
 
             </div>
@@ -216,7 +220,7 @@
                 </div>
 
                 <label class="switch">
-                    <input type="checkbox" checked>
+                    <input type="checkbox" id="notif-conteudos" checked>
                     <span class="slider"></span>
                 </label>
             </div>
@@ -228,7 +232,7 @@
                 </div>
 
                 <label class="switch">
-                    <input type="checkbox">
+                    <input type="checkbox" id="notif-lembretes">
                     <span class="slider"></span>
                 </label>
             </div>
@@ -244,11 +248,26 @@
                     <p>Altere a senha utilizada para acessar sua conta.</p>
                 </div>
 
-                <button class="botao-config">
+                <button type="button" class="botao-config" id="botao-senha">
                     Alterar senha
                 </button>
 
             </div>
+
+            <form class="form-senha" id="form-senha" hidden>
+                <div class="campo-config">
+                    <label for="nova-senha">Nova senha</label>
+                    <input type="password" id="nova-senha" minlength="6" required placeholder="Mínimo de 6 caracteres">
+                </div>
+
+                <div class="campo-config">
+                    <label for="confirmar-senha">Confirme a nova senha</label>
+                    <input type="password" id="confirmar-senha" minlength="6" required placeholder="Digite a senha de novo">
+                </div>
+
+                <button type="submit" class="botao-salvar">Salvar nova senha</button>
+                <p class="mensagem-config" id="mensagem-senha" aria-live="polite"></p>
+            </form>
 
             <div class="config-opcao">
 
@@ -257,9 +276,9 @@
                     <p>Encerre sua sessão atual no EstudaAí.</p>
                 </div>
 
-                <button class="botao-config sair">
+                <a href="index.html" class="botao-config sair" id="botao-sair">
                     Sair
-                </button>
+                </a>
 
             </div>
         </section>
@@ -273,7 +292,7 @@
                     <p>Esta ação excluirá permanentemente sua conta e seus dados.</p>
                 </div>
 
-                <button class="botao-excluir">
+                <button type="button" class="botao-excluir" id="botao-excluir">
                     Excluir conta
                 </button>
             </div>
@@ -288,7 +307,7 @@
         <br>
     </footer>
     
-    <script src="java/script.js"></script>
+    <script src="java/config.js"></script>
 </body>
 
 </html>

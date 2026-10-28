@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/estudai.png">
+    <title>Estuda Aí - Anotações</title>
+    <!--FONTE MONTSERRAT BOLD-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+
+    <!--FONTE MONTSERRAT MEDIUM-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style/style2.css">
+    <link rel="stylesheet" href="style/tema-escuro.css">
+    <script src="java/tema.js"></script>
+</head>
+<body>
+
+    <header>
+        <aside class="sidebar">
+            <div class="logo-titulo">
+                <img src="images/estudai.png" alt="Logo Estuda Aí" class="logo">
+            </div>
+            
+            <div class="textos-sidebar">
+                <a href="dashboard.html" class="item-sidebar">
+                    <img src="images/inicio.png">
+                    Início
+                </a>
+                
+                <a href="busca.html" class="item-sidebar">
+                    <img src="images/explorar.png">
+                    Explorar
+                </a>
+                
+                <a href="meuscont.html" class="item-sidebar">
+                    <img src="images/meusconteudos.png">
+                    Meus conteúdos
+                </a>
+
+                <a href="progresso.html" class="item-sidebar">
+                    <img src="images/favoritos.png">
+                    Progresso
+                </a>
+                
+                <a href="anotacao.html" class="item-atual">
+                    <img src="images/avaliacoes.png">
+                    Anotações
+                </a>
+
+                <a href="exercicios.html" class="item-sidebar">
+                    <img src="images/simulados.png">
+                    Exercícios
+                </a>
+
+                <a href="agenda.html" class="item-sidebar">
+                    <img src="images/agenda.png">
+                    Agenda
+                </a>
+
+                <a href="config.html" class="item-sidebar">
+                    <img src="images/config.png">
+                    Configurações
+                </a>
+            </div>
+        </aside>
+    </header>  
+
+    <main>
+        
+        <div class="ini-anotacao">
+            <h1>Anotações</h1>
+            <button type="button" class="botao-anotacao" id="botao-nova-anotacao">+ Adicionar anotação</button>
+        </div>
+        <p>Guarde resumos e lembretes das suas matérias. Tudo fica salvo neste navegador.</p>
+
+        <form class="anotacao-form" id="form-anotacao" hidden>
+            <h2 id="titulo-form-anotacao">Nova anotação</h2>
+
+            <div class="anotacao-linha">
+                <div class="campo-config">
+                    <label for="titulo-anotacao">Título</label>
+                    <input type="text" id="titulo-anotacao" maxlength="60" required placeholder="Ex.: Resumo de frações">
+                </div>
+
+                <div class="campo-config">
+                    <label for="materia-anotacao">Matéria</label>
+                    <select id="materia-anotacao">
+                        <option>Português</option>
+                        <option>Matemática</option>
+                        <option>História</option>
+                        <option>Geografia</option>
+                        <option>Biologia</option>
+                        <option>Física</option>
+                        <option>Química</option>
+                        <option>Outra</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="campo-config">
+                <label for="texto-anotacao">Anotação</label>
+                <textarea id="texto-anotacao" rows="6" required placeholder="Escreva aqui..."></textarea>
+            </div>
+
+            <div class="anotacao-botoes">
+                <button type="submit" class="botao-salvar">Salvar anotação</button>
+                <button type="button" class="botao-cancelar" id="botao-cancelar-anotacao">Cancelar</button>
+            </div>
+        </form>
+
+        <section class="anotacoes-filtros">
+            <input type="search" id="busca-anotacoes" class="campo-busca" placeholder="Buscar nas anotações..." aria-label="Buscar anotações">
+
+            <select id="filtro-materia-anotacoes" class="select-config" aria-label="Filtrar por matéria">
+                <option value="todas">Todas as matérias</option>
+                <option>Português</option>
+                <option>Matemática</option>
+                <option>História</option>
+                <option>Geografia</option>
+                <option>Biologia</option>
+                <option>Física</option>
+                <option>Química</option>
+                <option>Outra</option>
+            </select>
+        </section>
+
+        <p class="contador-anotacoes" id="contador-anotacoes" aria-live="polite"></p>
+        <div class="lista-anotacoes" id="lista-anotacoes"></div>
+        <p class="anotacoes-vazio" id="anotacoes-vazio" hidden></p>
+    </main>
+
+    <footer>
+        <ul>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+        <p>&copy;2026 Estuda Aí - Todos os direitos reservados.</p>
+        <br>
+    </footer>
+
+    <script src="java/anotacao.js"></script>
+</body>
+</html>
