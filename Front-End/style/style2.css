@@ -1412,3 +1412,6 @@ a.botao-config{
         width: 100%;
     }
 }
+
+/* Aguarda a verificação de login antes de exibir a área do estudante. */
+.verificando-sessao body { visibility: hidden; }

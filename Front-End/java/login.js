@@ -46,26 +46,70 @@ campoConfirmacao.addEventListener("input", function () {
     mensagemCadastro.textContent = "";
 });
 
-formLogin.addEventListener("submit", function (evento) {
-    evento.preventDefault();
+let enviandoAcesso = false;
 
-    window.location.assign("dashboard.html");
-});
+async function enviarAcesso(formulario, cadastro) {
+    if (enviandoAcesso) return;
+    const mensagem = cadastro ? mensagemCadastro : mensagemLogin;
+    mensagem.textContent = "";
 
-formCadastro.addEventListener("submit", function (evento) {
-    evento.preventDefault();
-
-    if (!validarSenha()) {
+    if (cadastro && !validarSenha()) {
         campoSenha.reportValidity();
         return;
     }
-
-    if (campoSenha.value !== campoConfirmacao.value) {
+    if (cadastro && campoSenha.value !== campoConfirmacao.value) {
         mensagemCadastro.textContent = "As senhas não coincidem.";
         return;
     }
+    if (!clienteSupabase) {
+        mensagem.textContent = "Não foi possível conectar. Verifique a conexão e recarregue a página.";
+        return;
+    }
 
-    window.location.assign("dashboard.html");
+    const email = document.getElementById(cadastro ? "email-cadastro" : "email-login").value.trim();
+    const senha = cadastro ? campoSenha.value : document.getElementById("senha-login").value;
+    const botoes = document.querySelectorAll(".login button[type='submit']");
+    enviandoAcesso = true;
+    botoes.forEach(botao => botao.disabled = true);
+    mensagem.textContent = cadastro ? "Criando sua conta..." : "Entrando...";
+
+    try {
+        const resposta = cadastro
+            ? await clienteSupabase.auth.signUp({
+                email,
+                password: senha,
+                options: { data: { data_nascimento: document.getElementById("data").value || null } }
+            })
+            : await clienteSupabase.auth.signInWithPassword({ email, password: senha });
+
+        if (resposta.error) {
+            mensagem.textContent = mensagemErroAuth(resposta.error);
+            return;
+        }
+        if (!resposta.data.session) {
+            mensagem.textContent = "Confira seu e-mail para confirmar o cadastro e depois entre na sua conta.";
+            return;
+        }
+        window.location.assign("dashboard.html");
+    } catch {
+        mensagem.textContent = "Não foi possível conectar. Verifique a conexão e tente novamente.";
+    } finally {
+        enviandoAcesso = false;
+        botoes.forEach(botao => botao.disabled = false);
+    }
+}
+
+formLogin.addEventListener("submit", function (evento) {
+    evento.preventDefault();
+    enviarAcesso(formLogin, false);
 });
+formCadastro.addEventListener("submit", function (evento) {
+    evento.preventDefault();
+    enviarAcesso(formCadastro, true);
+});
+
+if (new URLSearchParams(window.location.search).get("erro") === "sessao") {
+    mensagemLogin.textContent = "Não foi possível verificar sua sessão. Confira a conexão e entre novamente.";
+}
 
 validarSenha();

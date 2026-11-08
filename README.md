@@ -18,3 +18,21 @@ Linkar js
         tamanho do texto
         lembretes estudo
         senha
+
+
+## Cadastro e login com Supabase
+
+Abra `Front-End/login.html` pelo Live Server do VS Code e mantenha a internet conectada.
+O cadastro e o login usam o Supabase Auth do projeto EstudaAI.
+A biblioteca do navegador está fixada na versão 2.119.0.
+
+- Cadastre uma conta para entrar no dashboard. A confirmação de e-mail está desativada para os testes.
+- Recarregar uma página mantém a sessão. Use Configurações > Sair para encerrá-la neste navegador.
+- Sem sessão válida, as páginas internas voltam para o login.
+- A chave em `java/supabase.js` é publicável. Chaves secretas e senha administrativa não entram no site.
+- Os ajustes de permissão aplicados no banco estão registrados em `supabase/seguranca.sql`.
+
+Esta etapa integra as contas. Perfil, agenda e anotações ainda usam o armazenamento
+local anterior, e o progresso ainda precisa ser ligado às respostas dos exercícios.
+Esses registros ainda não estão separados por conta nem sincronizados com o banco.
+A tela de Configurações também tem pendências anteriores na edição de perfil e senha.
