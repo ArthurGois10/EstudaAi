@@ -61,7 +61,13 @@
             <input type="email" id="email-cadastro" class="email-criar-in" autocomplete="email" required placeholder="exemplo@email.com">
 
             <label for="senha-cadastro">Senha:</label>
-            <input type="password" id="senha-cadastro" class="senha-criar-in" autocomplete="new-password" required placeholder="Digite sua senha">
+            <input type="password" id="senha-cadastro" class="senha-criar-in" autocomplete="new-password" minlength="8" aria-describedby="requisitos-senha" required placeholder="Digite sua senha">
+            <ul id="requisitos-senha" class="requisitos-senha" aria-live="polite">
+                <li id="requisito-tamanho"><span role="img" aria-label="Pendente">○</span> Pelo menos 8 caracteres</li>
+                <li id="requisito-maiuscula"><span role="img" aria-label="Pendente">○</span> Uma letra maiúscula</li>
+                <li id="requisito-numero"><span role="img" aria-label="Pendente">○</span> Um número</li>
+                <li id="requisito-especial"><span role="img" aria-label="Pendente">○</span> Um caractere especial (ex.: !, @, #)</li>
+            </ul>
 
             <label for="confirmar-senha-cadastro">Confirme sua senha:</label>
             <input type="password" id="confirmar-senha-cadastro" class="senha-criar-conf-in" autocomplete="new-password" required placeholder="Confirme sua senha">
