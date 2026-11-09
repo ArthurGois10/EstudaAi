@@ -20,15 +20,8 @@ if (tamanhoTexto[tamanhoSalvo]) {
 }
 
 
-//Nome do usuario/ligar bot de tema
+//Ligar botao de tema
 document.addEventListener("DOMContentLoaded", function () {
-    const perfil = JSON.parse(localStorage.getItem(Key_Perfil)) || {};
-    const titulo = document.querySelector("main h1");
-
-    if (perfil.nome && titulo) {
-        titulo.textContent = titulo.textContent.replace("Usuário", perfil.nome);
-    }
-
     const botaoTema = document.getElementById("botao-tema");
     if (!botaoTema) return;
     botaoTema.checked = document.documentElement.classList.contains("tema-escuro");

@@ -16,6 +16,12 @@
                 window.location.replace(destino);
                 return;
             }
+            const nomeSalvo = data.user.user_metadata?.nome;
+            const nome = typeof nomeSalvo === "string" && nomeSalvo.trim()
+                ? nomeSalvo.trim() : "Usuário";
+            document.querySelectorAll("[data-nome-usuario]").forEach(function (elemento) {
+                elemento.textContent = nome;
+            });
             document.documentElement.classList.remove("verificando-sessao");
         } catch {
             window.location.replace("login.html?erro=sessao");

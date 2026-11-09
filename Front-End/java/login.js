@@ -2,6 +2,7 @@ const formLogin = document.getElementById("form-login");
 const formCadastro = document.getElementById("form-cadastro");
 const mensagemLogin = document.getElementById("mensagem-login");
 const mensagemCadastro = document.getElementById("mensagem-cadastro");
+const campoNomeCadastro = document.getElementById("nome-cadastro");
 const campoSenha = document.getElementById("senha-cadastro");
 const campoConfirmacao = document.getElementById("confirmar-senha-cadastro");
 
@@ -46,6 +47,17 @@ campoConfirmacao.addEventListener("input", function () {
     mensagemCadastro.textContent = "";
 });
 
+function validarNome() {
+    campoNomeCadastro.setCustomValidity(campoNomeCadastro.value.trim()
+        ? "" : "Digite seu nome.");
+    return campoNomeCadastro.checkValidity();
+}
+
+campoNomeCadastro.addEventListener("input", function () {
+    validarNome();
+    mensagemCadastro.textContent = "";
+});
+
 let enviandoAcesso = false;
 
 async function enviarAcesso(formulario, cadastro) {
@@ -53,6 +65,10 @@ async function enviarAcesso(formulario, cadastro) {
     const mensagem = cadastro ? mensagemCadastro : mensagemLogin;
     mensagem.textContent = "";
 
+    if (cadastro && !validarNome()) {
+        campoNomeCadastro.reportValidity();
+        return;
+    }
     if (cadastro && !validarSenha()) {
         campoSenha.reportValidity();
         return;
@@ -78,7 +94,12 @@ async function enviarAcesso(formulario, cadastro) {
             ? await clienteSupabase.auth.signUp({
                 email,
                 password: senha,
-                options: { data: { data_nascimento: document.getElementById("data").value || null } }
+                options: {
+                    data: {
+                        nome: campoNomeCadastro.value.trim(),
+                        data_nascimento: document.getElementById("data").value || null
+                    }
+                }
             })
             : await clienteSupabase.auth.signInWithPassword({ email, password: senha });
 

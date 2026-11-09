@@ -360,7 +360,7 @@ footer{
         text-align: center;
     }
 
-    .login input[type="email"], .login input[type="password"], .login input[type="date"]{
+    .login input[type="text"], .login input[type="email"], .login input[type="password"], .login input[type="date"]{
         border-color: var(--cor-primaria);
         width: 100%;
         margin: 5px;
