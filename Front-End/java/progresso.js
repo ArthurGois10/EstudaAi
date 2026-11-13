@@ -1,33 +1,26 @@
-// ====================
-// Tela Progresso
-// ====================
-let progressoGeral = 40;
-let modulosConcluidos = 2;
-let totalModulos = 10;
-let conteudosAssistidos = 70;
-let exerciciosRealizados = 10;
-
-// Progresso geral 
-const textoProgresso = document.getElementById("porc-progresso-geral");
-const barraProgresso = document.getElementById("barra-progresso-geral");
-textoProgresso.textContent = progressoGeral + "%";
-barraProgresso.style.width = progressoGeral + "%";
-
-// Modulos feitos
-const textoModulos = document.getElementById("modulos-concluidos");
-const barraModulos = document.getElementById("barra-modulos");
-textoModulos.textContent = modulosConcluidos + " de " + totalModulos + " módulos";
-let porcentagemModulos = (modulosConcluidos / totalModulos) * 100;
-barraModulos.style.width = porcentagemModulos + "%";
-
-// Conteudos assidtidos
-const textoConteudos = document.getElementById("porc-conteudos");
-const barraConteudos = document.getElementById("barra-conteudos");
-textoConteudos.textContent = conteudosAssistidos + "%";
-barraConteudos.style.width = conteudosAssistidos + "%";
-
-// Exercicios feitos 
-const textoExercicios = document.getElementById("porc-exercicios");
-const barraExercicios = document.getElementById("barra-exercicios");
-textoExercicios.textContent = exerciciosRealizados + "%";
-barraExercicios.style.width = exerciciosRealizados + "%";
+// As porcentagens consideram questões distintas respondidas, mesmo quando há erro.
+async function mostrarProgresso() {
+    try {
+        const resumo = await progressoLocal.consultar();
+        const porcentagem = progressoLocal.porcentagem(resumo.porcentagem);
+        document.getElementById("porc-progresso-geral").textContent = porcentagem;
+        document.getElementById("barra-progresso-geral").style.width = resumo.porcentagem + "%";
+        document.getElementById("modulos-concluidos").textContent = resumo.modulos + " de " + resumo.totalModulos + " módulos";
+        document.getElementById("barra-modulos").style.width = resumo.modulos / resumo.totalModulos * 100 + "%";
+        document.getElementById("porc-conteudos").textContent = resumo.acertos + " de " + resumo.realizadas + " — " + progressoLocal.porcentagem(resumo.porcentagemAcertos);
+        document.getElementById("barra-conteudos").style.width = resumo.porcentagemAcertos + "%";
+        document.getElementById("porc-exercicios").textContent = resumo.realizadas + " de " + resumo.total + " — " + porcentagem;
+        document.getElementById("barra-exercicios").style.width = resumo.porcentagem + "%";
+        document.getElementById("resumo-progresso").textContent = "Cada questão conta uma vez, mesmo ao repetir. Um módulo corresponde a todas as questões de um assunto. Os acertos consideram sua última resposta.";
+    } catch {
+        ["porc-progresso-geral", "modulos-concluidos", "porc-conteudos", "porc-exercicios"].forEach(id => {
+            document.getElementById(id).textContent = "Indisponível";
+        });
+        document.getElementById("resumo-progresso").textContent = "Não foi possível carregar o progresso. Recarregue a página para tentar novamente.";
+    }
+}
+mostrarProgresso();
+window.addEventListener("pageshow", evento => { if (evento.persisted) mostrarProgresso(); });
+window.addEventListener("storage", evento => {
+    if (!evento.key || evento.key.startsWith("estudaai-progresso:")) mostrarProgresso();
+});

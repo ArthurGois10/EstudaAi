@@ -533,6 +533,7 @@ const progressoQuestoes = document.getElementById("progresso-questoes");
 
 let indiceQuestao = 0;
 let respondida = false;
+let salvandoProgresso = false;
 
 function mostrarEstado(titulo, descricao) {
     estadoExercicios.hidden = false;
@@ -626,10 +627,10 @@ selectAssunto.addEventListener("change", function () {
 // Limpa a questão anterior quando a matéria muda.
 selectMateria.addEventListener("change", limparQuestao);
 
-formQuestao.addEventListener("submit", function (evento) {
+formQuestao.addEventListener("submit", async function (evento) {
     evento.preventDefault();
 
-    if (respondida) return;
+    if (respondida || salvandoProgresso) return;
 
     const selecionada = formQuestao.querySelector('input[name="resposta"]:checked');
 
@@ -637,6 +638,28 @@ formQuestao.addEventListener("submit", function (evento) {
 
     const questao = questoes[selectAssunto.value][indiceQuestao];
     const acertou = Number(selecionada.value) === questao.correta;
+
+    salvandoProgresso = true;
+    botaoResponder.disabled = true;
+    selectMateria.disabled = true;
+    selectAssunto.disabled = true;
+    alternativasQuestao.querySelectorAll("input").forEach(input => input.disabled = true);
+    mensagemQuestao.classList.remove("acerto", "erro");
+    mensagemQuestao.textContent = "Salvando progresso...";
+    try {
+        await progressoLocal.salvar(questoes, selectAssunto.value, questao, acertou);
+    } catch {
+        mensagemQuestao.classList.add("erro");
+        mensagemQuestao.textContent = "Não foi possível salvar seu progresso neste navegador. Tente conferir a resposta novamente.";
+        botaoResponder.disabled = false;
+        alternativasQuestao.querySelectorAll("input").forEach(input => input.disabled = false);
+        return;
+    } finally {
+        salvandoProgresso = false;
+        selectMateria.disabled = false;
+        selectAssunto.disabled = false;
+    }
+
 
     mensagemQuestao.classList.toggle("acerto", acertou);
     mensagemQuestao.classList.toggle("erro", !acertou);

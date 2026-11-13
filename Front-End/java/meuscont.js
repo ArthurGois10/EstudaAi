@@ -4,10 +4,21 @@ const listaMateriais = document.getElementById("lista-materiais");
 const contadorMateriais = document.getElementById("contador-materiais");
 const materiaisVazio = document.getElementById("materiais-vazio");
 
-//Continue de onde parou
-const progressoRetomar = 65;
-document.getElementById("barra-retomar").style.width = progressoRetomar + "%";
-document.getElementById("porc-retomar").textContent = progressoRetomar + "% concluído";
+// O indicador usa o mesmo progresso das questões.
+async function mostrarProgressoRetomar() {
+    try {
+        const resumo = await progressoLocal.consultar();
+        document.getElementById("barra-retomar").style.width = resumo.porcentagem + "%";
+        document.getElementById("porc-retomar").textContent = resumo.realizadas + " de " + resumo.total + " questões — " + progressoLocal.porcentagem(resumo.porcentagem);
+    } catch {
+        document.getElementById("porc-retomar").textContent = "Progresso indisponível";
+    }
+}
+mostrarProgressoRetomar();
+window.addEventListener("pageshow", evento => { if (evento.persisted) mostrarProgressoRetomar(); });
+window.addEventListener("storage", evento => {
+    if (!evento.key || evento.key.startsWith("estudaai-progresso:")) mostrarProgressoRetomar();
+});
 
 //Anotaçoes
 const anotacoesSalvas = JSON.parse(localStorage.getItem("estudaai-anotacoes")) || [];
