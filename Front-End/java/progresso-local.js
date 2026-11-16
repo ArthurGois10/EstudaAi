@@ -1,19 +1,32 @@
-// Progresso salvo somente neste navegador, separado pela conta autenticada.
+// Progresso guardado no Supabase, por conta. Este navegador mantém uma cópia
+// para funcionar sem conexão e reenvia depois o que ficou pendente.
 const progressoLocal = {
-    async chave() {
+    async usuario() {
         const { data, error } = await clienteSupabase.auth.getSession();
         if (error || !data.session?.user) throw new Error("Sessão indisponível.");
-        return "estudaai-progresso:" + data.session.user.id;
+        return data.session.user.id;
+    },
+
+    chave(usuario) {
+        return "estudaai-progresso:" + usuario;
     },
 
     ler(chave) {
         const salvo = localStorage.getItem(chave);
-        if (!salvo) return { catalogo: [], respostas: {} };
+        if (!salvo) return { respostas: {}, pendentes: [] };
         const dados = JSON.parse(salvo);
-        if (!dados || !Array.isArray(dados.catalogo) || !dados.respostas || typeof dados.respostas !== "object" || Array.isArray(dados.respostas)) {
+        if (!dados || !dados.respostas || typeof dados.respostas !== "object" || Array.isArray(dados.respostas)) {
             throw new Error("Progresso salvo em formato inválido.");
         }
-        return dados;
+        // Respostas gravadas antes da sincronização ainda não foram enviadas.
+        const pendentes = Array.isArray(dados.pendentes) ? dados.pendentes : Object.keys(dados.respostas);
+        return { respostas: dados.respostas, pendentes };
+    },
+
+    gravar(chave, dados) {
+        const texto = JSON.stringify(dados);
+        // Regravar o mesmo conteúdo dispararia avisos desnecessários nas outras abas.
+        if (localStorage.getItem(chave) !== texto) localStorage.setItem(chave, texto);
     },
 
     id(assunto, questao) {
@@ -21,34 +34,79 @@ const progressoLocal = {
         return JSON.stringify([String(assunto), questao.enunciado]);
     },
 
-    catalogo(questoes) {
+    catalogo() {
         return Object.entries(questoes).flatMap(([assunto, lista]) =>
             lista.map(questao => ({ id: this.id(assunto, questao), assunto }))
         );
     },
 
-    async salvar(questoes, assunto, questao, acertou) {
-        const chave = await this.chave();
+    async enviarPendentes(usuario, dados) {
+        const linhas = dados.pendentes
+            .filter(id => typeof dados.respostas[id] === "boolean")
+            .map(id => ({
+                user_id: usuario,
+                questao_id: id,
+                acertou: dados.respostas[id],
+                atualizado_em: new Date().toISOString()
+            }));
+        if (linhas.length) {
+            const { error } = await clienteSupabase.from("progresso_respostas").upsert(linhas);
+            if (error) throw error;
+        }
+        dados.pendentes = [];
+    },
+
+    // Envia o que falta e passa a usar as respostas do banco, que valem para qualquer dispositivo.
+    async sincronizar(usuario, dados) {
+        await this.enviarPendentes(usuario, dados);
+        const { data, error } = await clienteSupabase
+            .from("progresso_respostas")
+            .select("questao_id, acertou")
+            .order("questao_id");
+        if (error) throw error;
+        dados.respostas = Object.fromEntries(data.map(linha => [linha.questao_id, linha.acertou]));
+    },
+
+    async salvar(assunto, questao, acertou) {
+        const usuario = await this.usuario();
+        const chave = this.chave(usuario);
         const dados = this.ler(chave);
-        dados.catalogo = this.catalogo(questoes);
-        dados.respostas[this.id(assunto, questao)] = acertou;
-        localStorage.setItem(chave, JSON.stringify(dados));
+        const id = this.id(assunto, questao);
+        dados.respostas[id] = acertou;
+        if (!dados.pendentes.includes(id)) dados.pendentes.push(id);
+        this.gravar(chave, dados);
+        try {
+            await this.enviarPendentes(usuario, dados);
+            this.gravar(chave, dados);
+        } catch {
+            // Sem conexão: a resposta fica pendente e é enviada na próxima sincronização.
+        }
     },
 
     async consultar() {
-        const dados = this.ler(await this.chave());
-        const respondidas = dados.catalogo.filter(item => typeof dados.respostas[item.id] === "boolean");
-        const assuntos = [...new Set(dados.catalogo.map(item => item.assunto))];
-        const modulos = assuntos.filter(assunto => dados.catalogo.filter(item => item.assunto === assunto)
+        const usuario = await this.usuario();
+        const chave = this.chave(usuario);
+        const dados = this.ler(chave);
+        let sincronizado = true;
+        try {
+            await this.sincronizar(usuario, dados);
+        } catch {
+            sincronizado = false;
+        }
+        this.gravar(chave, dados);
+
+        const catalogo = this.catalogo();
+        const respondidas = catalogo.filter(item => typeof dados.respostas[item.id] === "boolean");
+        const assuntos = [...new Set(catalogo.map(item => item.assunto))];
+        const modulos = assuntos.filter(assunto => catalogo.filter(item => item.assunto === assunto)
             .every(item => typeof dados.respostas[item.id] === "boolean")).length;
-        // Catálogo inicial do projeto; passa a ser calculado pela lista após praticar.
-        const total = dados.catalogo.length || 70;
         const acertos = respondidas.filter(item => dados.respostas[item.id]).length;
         return {
-            total, realizadas: respondidas.length, acertos, modulos,
-            totalModulos: assuntos.length || 14,
-            porcentagem: respondidas.length / total * 100,
-            porcentagemAcertos: respondidas.length ? acertos / respondidas.length * 100 : 0
+            total: catalogo.length, realizadas: respondidas.length, acertos, modulos,
+            totalModulos: assuntos.length,
+            porcentagem: respondidas.length / catalogo.length * 100,
+            porcentagemAcertos: respondidas.length ? acertos / respondidas.length * 100 : 0,
+            sincronizado
         };
     },
 

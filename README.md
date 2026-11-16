@@ -32,7 +32,10 @@ A biblioteca do navegador está fixada na versão 2.119.0.
 - A chave em `java/supabase.js` é publicável. Chaves secretas e senha administrativa não entram no site.
 - Os ajustes de permissão aplicados no banco estão registrados em `supabase/seguranca.sql`.
 
-Esta etapa integra as contas. Perfil, agenda e anotações ainda usam o armazenamento
-local anterior, e o progresso ainda precisa ser ligado às respostas dos exercícios.
-Esses registros ainda não estão separados por conta nem sincronizados com o banco.
+O progresso dos exercícios fica na tabela `progresso_respostas` do Supabase, criada
+por `supabase/progresso.sql` (execute uma vez no SQL Editor do projeto). Sem conexão,
+as respostas ficam neste navegador e são enviadas na próxima sincronização.
+
+Perfil, agenda e anotações ainda usam o armazenamento local anterior. Esses registros
+ainda não estão separados por conta nem sincronizados com o banco.
 A tela de Configurações também tem pendências anteriores na edição de perfil e senha.

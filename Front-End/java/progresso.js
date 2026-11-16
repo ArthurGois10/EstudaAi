@@ -11,7 +11,8 @@ async function mostrarProgresso() {
         document.getElementById("barra-conteudos").style.width = resumo.porcentagemAcertos + "%";
         document.getElementById("porc-exercicios").textContent = resumo.realizadas + " de " + resumo.total + " — " + porcentagem;
         document.getElementById("barra-exercicios").style.width = resumo.porcentagem + "%";
-        document.getElementById("resumo-progresso").textContent = "Cada questão conta uma vez, mesmo ao repetir. Um módulo corresponde a todas as questões de um assunto. Os acertos consideram sua última resposta.";
+        document.getElementById("resumo-progresso").textContent = "Cada questão conta uma vez, mesmo ao repetir. Um módulo corresponde a todas as questões de um assunto. Os acertos consideram sua última resposta."
+            + (resumo.sincronizado ? " Seu progresso está salvo na sua conta." : " Sem conexão com o servidor: mostrando o progresso salvo neste navegador.");
     } catch {
         ["porc-progresso-geral", "modulos-concluidos", "porc-conteudos", "porc-exercicios"].forEach(id => {
             document.getElementById(id).textContent = "Indisponível";
