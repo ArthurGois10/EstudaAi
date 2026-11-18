@@ -36,6 +36,11 @@ O progresso dos exercícios fica na tabela `progresso_respostas` do Supabase, cr
 por `supabase/progresso.sql` (execute uma vez no SQL Editor do projeto). Sem conexão,
 as respostas ficam neste navegador e são enviadas na próxima sincronização.
 
-Perfil, agenda e anotações ainda usam o armazenamento local anterior. Esses registros
-ainda não estão separados por conta nem sincronizados com o banco.
-A tela de Configurações também tem pendências anteriores na edição de perfil e senha.
+Em Configurações, o nome e o nível de ensino ficam na conta do Supabase, e a troca de
+senha segue os mesmos requisitos do cadastro. A exclusão de conta usa a função
+`excluir_conta`, criada por `supabase/excluir-conta.sql` (execute uma vez no SQL Editor);
+ela apaga a conta e o progresso no banco.
+
+Agenda, anotações, foto, matérias de interesse, tamanho do texto e notificações ainda
+usam o armazenamento local. Esses registros ainda não estão separados por conta nem
+sincronizados com o banco.
