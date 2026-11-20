@@ -4,6 +4,7 @@
 // O objeto materia e a listaMaterias vêm do materias.js.
 const Key_Exercicio = "estudaai-exercicio-escolhido";
 
+const filtroNivel = document.querySelectorAll("#filtro-nivel input");
 const listaDisciplinas = document.getElementById("lista-disciplinas");
 
 // Guarda a matéria e o assunto para a tela de Exercícios já abrir preenchida.
@@ -35,8 +36,18 @@ function criarCardConteudo(item, assunto) {
     return card;
 }
 
-// Mostra cada matéria com os seus conteúdos.
+// Lista os níveis marcados no filtro.
+function niveisEscolhidos() {
+    const marcados = [];
+    filtroNivel.forEach(function (checkbox) {
+        if (checkbox.checked) marcados.push(checkbox.value);
+    });
+    return marcados;
+}
+
+// Mostra cada matéria com os seus conteúdos dos níveis marcados no filtro.
 function mostrarDisciplinas() {
+    const niveis = niveisEscolhidos();
     listaDisciplinas.replaceChildren();
 
     listaMaterias.forEach(function (item) {
@@ -48,11 +59,18 @@ function mostrarDisciplinas() {
         secao.className = "exp-disciplina";
 
         materia[item.chave].forEach(function (assunto) {
+            // Sem nenhum nível marcado, mostra todos.
+            if (niveis.length > 0 && !niveis.includes(assunto.nivel)) return;
+
             secao.append(criarCardConteudo(item, assunto));
         });
 
         listaDisciplinas.append(tituloMateria, secao);
     });
 }
+
+filtroNivel.forEach(function (checkbox) {
+    checkbox.addEventListener("change", mostrarDisciplinas);
+});
 
 mostrarDisciplinas();

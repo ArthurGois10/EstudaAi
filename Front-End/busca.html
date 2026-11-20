@@ -82,7 +82,31 @@
 
         <h2 class="inicio-tit">Explore por disciplina</h2>
 
-        <!-- Cada matéria e seus conteúdos são criados pelo busca.js -->
+        <p>Filtre por um ou mais níveis de ensino. Sem nenhum marcado, aparecem todos.</p>
+
+        <section class="materias-config" id="filtro-nivel" aria-label="Filtrar por nível de ensino">
+            <label class="materia-config">
+                <input type="checkbox" value="Ensino Fundamental">
+                Ensino Fundamental
+            </label>
+
+            <label class="materia-config">
+                <input type="checkbox" value="Ensino Médio">
+                Ensino Médio
+            </label>
+
+            <label class="materia-config">
+                <input type="checkbox" value="Vestibular">
+                Vestibular
+            </label>
+
+            <label class="materia-config">
+                <input type="checkbox" value="Faculdade">
+                Faculdade
+            </label>
+        </section>
+
+        <!-- Cada matéria e seus conteúdos são criados pelo busca.js, conforme o nível escolhido -->
         <div id="lista-disciplinas"></div>
 
 
