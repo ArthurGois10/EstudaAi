@@ -1,39 +1,54 @@
 // Matérias e assuntos, compartilhados entre Exercícios e Início.
+// Cada matéria tem um assunto por nível de ensino (ainda não usado para filtrar).
 const materia = {
 
 portugues: [
-    { id: 101, nome: "Interpretação de texto" },
-    { id: 102, nome: "Gramática" }
+    { id: 101, nome: "Interpretação de texto", nivel: "Ensino Fundamental" },
+    { id: 102, nome: "Gramática", nivel: "Ensino Médio" },
+    { id: 103, nome: "Figuras de linguagem", nivel: "Vestibular" },
+    { id: 104, nome: "Variação linguística", nivel: "Faculdade" }
 ],
 
 matematica: [
-    { id: 201, nome: "Frações" },
-    { id: 202, nome: "Geometria" },
+    { id: 201, nome: "Frações", nivel: "Ensino Fundamental" },
+    { id: 202, nome: "Geometria", nivel: "Ensino Médio" },
+    { id: 203, nome: "Porcentagem", nivel: "Vestibular" },
+    { id: 204, nome: "Derivadas", nivel: "Faculdade" }
 ],
 
 historia: [
-    { id: 301, nome: "Egito Antigo" },
-    { id: 302, nome: "Idade Média" }
+    { id: 301, nome: "Egito Antigo", nivel: "Ensino Fundamental" },
+    { id: 302, nome: "Idade Média", nivel: "Ensino Médio" },
+    { id: 303, nome: "Independência do Brasil", nivel: "Vestibular" },
+    { id: 304, nome: "Revolução Industrial", nivel: "Faculdade" }
 ],
 
 geografia: [
-    { id: 401, nome: "Cartografia" },
-    { id: 402, nome: "Relevo" }
+    { id: 401, nome: "Cartografia", nivel: "Ensino Fundamental" },
+    { id: 402, nome: "Relevo", nivel: "Ensino Médio" },
+    { id: 403, nome: "Clima", nivel: "Vestibular" },
+    { id: 404, nome: "Globalização", nivel: "Faculdade" }
 ],
 
 biologia: [
-    { id: 501, nome: "Ecossistema" },
-    { id: 502, nome: "Cadeia Alimentar" }
+    { id: 501, nome: "Ecossistema", nivel: "Ensino Fundamental" },
+    { id: 502, nome: "Cadeia Alimentar", nivel: "Ensino Médio" },
+    { id: 503, nome: "Genética", nivel: "Vestibular" },
+    { id: 504, nome: "Biologia Celular", nivel: "Faculdade" }
 ],
 
 fisica: [
-    { id: 601, nome: "Sistema Solar" },
-    { id: 602, nome: "Gravidade" }
+    { id: 601, nome: "Sistema Solar", nivel: "Ensino Fundamental" },
+    { id: 602, nome: "Gravidade", nivel: "Ensino Médio" },
+    { id: 603, nome: "Leis de Newton", nivel: "Vestibular" },
+    { id: 604, nome: "Eletricidade", nivel: "Faculdade" }
 ],
 
 quimica: [
-    { id: 701, nome: "Tabela Periodica" },
-    { id: 702, nome: "Atomos" }
+    { id: 702, nome: "Atomos", nivel: "Ensino Fundamental" },
+    { id: 701, nome: "Tabela Periodica", nivel: "Ensino Médio" },
+    { id: 703, nome: "Ligações Químicas", nivel: "Vestibular" },
+    { id: 704, nome: "Química Orgânica", nivel: "Faculdade" }
 ]
 };
 

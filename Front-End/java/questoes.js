@@ -1,23 +1,16 @@
 // Banco de questões, compartilhado entre Exercícios, Progresso e Meus conteúdos.
+// Cada assunto tem 3 questões curtas e diretas. O nível de cada assunto está no materias.js.
 const questoes = {
+
+    // ==================== PORTUGUÊS ====================
+
+    // Interpretação de texto - Ensino Fundamental
     101: [
         {
             enunciado: '"O cachorro do João latiu a noite inteira e não deixou os vizinhos dormirem." De acordo com o texto, qual foi o motivo de os vizinhos não conseguirem dormir?',
             alternativas: ["O barulho da rua", "O cachorro do João", "A música alta do vizinho", "O choro de um bebê"],
             correta: 1,
             explicacao: "O texto menciona que o cachorro do João latiu a noite inteira, o que causou incômodo aos vizinhos, impedindo-os de dormir."
-        },
-        {
-            enunciado: '"Proibido pisar na grama." O tipo de texto e o objetivo principal dessa placa são, respectivamente:',
-            alternativas: ["Literária e contar uma história engraçada.", "Injuntiva (ou instrucional/orientadora) e dar uma ordem ou regra de circulação.", "Poética e descrever as cores e o formato da grama.", "Científica e explicar como a grama cresce."],
-            correta: 1,
-            explicacao: "Textos injuntivos ou instrucionais têm como finalidade orientar, aconselhar ou determinar uma conduta/regra para o leitor"
-        },
-        {
-            enunciado: '"João acordou cedo às seis horas da manhã, tomou um copo de leite e saiu de casa correndo para não perder o ônibus das seis e meia." De acordo com o texto, João saiu de casa às seis e meia porque:',
-            alternativas: ["Acordou muito tarde", "Queria caminhar no parque", "Precisava pegar o ônibus nesse horário para não perdê-lo", "O ônibus quebrou no caminho"],
-            correta: 2,
-            explicacao: ' próprio texto liga a ação de "sair correndo" diretamente ao objetivo de "não perder o ônibus das seis e meia".'
         },
         {
             enunciado: "\"Marina viu nuvens escuras no céu e colocou um guarda-chuva na mochila antes de sair.\" O que podemos concluir sobre a atitude de Marina?",
@@ -32,6 +25,8 @@ const questoes = {
             explicacao: "A expressão \"porque estava doente\" apresenta o motivo de Pedro ter ficado em casa, mesmo querendo jogar bola."
         }
     ],
+
+    // Gramática - Ensino Médio
     102: [
         {
             enunciado: 'Na frase "O menino comprou um livro novo", a palavra "menino" é:',
@@ -50,20 +45,56 @@ const questoes = {
             alternativas: ["Jardim.", "Florido.", "Está.", "O."],
             correta: 1,
             explicacao: "\"Florido\" é um adjetivo porque atribui uma característica ao substantivo \"jardim\"."
-        },
-        {
-            enunciado: "Qual frase apresenta a concordância verbal correta?",
-            alternativas: ["Os alunos estuda todos os dias.", "As meninas brinca no parque.", "Os professores explicam a matéria.", "Nós gosta de aprender."],
-            correta: 2,
-            explicacao: "O sujeito \"os professores\" está no plural, por isso o verbo deve ficar no plural: \"explicam\"."
-        },
-        {
-            enunciado: "Qual sinal de pontuação deve encerrar a frase \"Onde você mora\"?",
-            alternativas: ["Ponto de interrogação (?).", "Vírgula (,).", "Dois-pontos (:).", "Ponto e vírgula (;)."],
-            correta: 0,
-            explicacao: "A frase faz uma pergunta direta. Por isso, deve terminar com um ponto de interrogação: \"Onde você mora?\"."
         }
     ],
+
+    // Figuras de linguagem - Vestibular
+    103: [
+        {
+            enunciado: '"Ela é uma flor." Qual figura de linguagem aparece na frase?',
+            alternativas: ["Metáfora.", "Hipérbole.", "Ironia.", "Onomatopeia."],
+            correta: 0,
+            explicacao: "A metáfora compara duas coisas sem usar \"como\": a pessoa é comparada a uma flor."
+        },
+        {
+            enunciado: '"Já te falei isso mil vezes!" é um exemplo de:',
+            alternativas: ["Metáfora.", "Hipérbole.", "Comparação.", "Onomatopeia."],
+            correta: 1,
+            explicacao: "A hipérbole é um exagero proposital. Ninguém falou exatamente mil vezes."
+        },
+        {
+            enunciado: '"O tique-taque do relógio" é um exemplo de:',
+            alternativas: ["Ironia.", "Metáfora.", "Onomatopeia.", "Hipérbole."],
+            correta: 2,
+            explicacao: "A onomatopeia imita um som. \"Tique-taque\" imita o som do relógio."
+        }
+    ],
+
+    // Variação linguística - Faculdade
+    104: [
+        {
+            enunciado: "O que é variação linguística?",
+            alternativas: ["Um erro de português.", "As diferentes formas de falar uma mesma língua.", "Uma língua estrangeira.", "Um sinal de pontuação."],
+            correta: 1,
+            explicacao: "A língua muda conforme a região, a idade, o grupo social e a situação. Essas diferenças são a variação linguística."
+        },
+        {
+            enunciado: '"Mandioca", "aipim" e "macaxeira" são nomes do mesmo alimento. Isso é uma variação:',
+            alternativas: ["Regional.", "Numérica.", "Musical.", "Matemática."],
+            correta: 0,
+            explicacao: "O mesmo alimento recebe nomes diferentes em cada região do Brasil. Isso é variação regional."
+        },
+        {
+            enunciado: "Qual linguagem é mais adequada para um trabalho acadêmico?",
+            alternativas: ["Cheia de gírias.", "Com abreviações de chat.", "Só com emojis.", "Formal."],
+            correta: 3,
+            explicacao: "Em trabalhos acadêmicos se usa a linguagem formal, que segue a norma-padrão."
+        }
+    ],
+
+    // ==================== MATEMÁTICA ====================
+
+    // Frações - Ensino Fundamental
     201: [
         {
             enunciado: "Quanto é 1/4 + 1/4?",
@@ -82,20 +113,10 @@ const questoes = {
             alternativas: ["1/4", "2/3", "3/2", "2/4"],
             correta: 3,
             explicacao: "Multiplicando o numerador e o denominador de 1/2 por 2, obtemos 2/4. As duas frações representam a mesma quantidade."
-        },
-        {
-            enunciado: "Uma pizza foi dividida em 8 fatias iguais. Se Ana comeu 3 fatias, qual fração da pizza ela comeu?",
-            alternativas: ["8/3", "3/8", "5/8", "3/5"],
-            correta: 1,
-            explicacao: "O denominador representa o total de partes iguais: 8. O numerador representa as partes consumidas: 3. Portanto, Ana comeu 3/8 da pizza."
-        },
-        {
-            enunciado: "Quanto é 1/2 + 1/4?",
-            alternativas: ["2/6", "1/6", "3/4", "1/4"],
-            correta: 2,
-            explicacao: "Primeiro, escrevemos 1/2 como 2/4. Depois, somamos: 2/4 + 1/4 = 3/4."
         }
     ],
+
+    // Geometria - Ensino Médio
     202: [
         {
             enunciado: "Qual é a área de um retângulo de 3 cm por 4 cm?",
@@ -114,20 +135,56 @@ const questoes = {
             alternativas: ["3", "4", "5", "6"],
             correta: 0,
             explicacao: "O triângulo é um polígono formado por três lados e três vértices."
-        },
-        {
-            enunciado: "Qual é a área de um quadrado de lado 6 cm?",
-            alternativas: ["12 cm²", "24 cm²", "30 cm²", "36 cm²"],
-            correta: 3,
-            explicacao: "A área de um quadrado é lado vezes lado: 6 × 6 = 36 cm²."
-        },
-        {
-            enunciado: "Um retângulo tem 7 cm de comprimento e 3 cm de largura. Qual é seu perímetro?",
-            alternativas: ["10 cm", "20 cm", "21 cm", "14 cm"],
-            correta: 1,
-            explicacao: "O perímetro é a soma de todos os lados: 7 + 3 + 7 + 3 = 20 cm."
         }
     ],
+
+    // Porcentagem - Vestibular
+    203: [
+        {
+            enunciado: "Quanto é 10% de 200?",
+            alternativas: ["2", "20", "100", "210"],
+            correta: 1,
+            explicacao: "10% é o mesmo que dividir por 10: 200 ÷ 10 = 20."
+        },
+        {
+            enunciado: "Quanto é 50% de 80?",
+            alternativas: ["8", "30", "40", "50"],
+            correta: 2,
+            explicacao: "50% é a metade: 80 ÷ 2 = 40."
+        },
+        {
+            enunciado: "Um produto de R$ 100 teve 20% de desconto. Quanto ele custa agora?",
+            alternativas: ["R$ 70", "R$ 80", "R$ 90", "R$ 120"],
+            correta: 1,
+            explicacao: "20% de 100 é 20. Então: 100 - 20 = R$ 80."
+        }
+    ],
+
+    // Derivadas - Faculdade
+    204: [
+        {
+            enunciado: "Qual é a derivada de f(x) = 5?",
+            alternativas: ["0", "1", "5", "x"],
+            correta: 0,
+            explicacao: "A derivada de um número constante é sempre 0, porque ele não varia."
+        },
+        {
+            enunciado: "Qual é a derivada de f(x) = x²?",
+            alternativas: ["x", "2x", "x³", "2"],
+            correta: 1,
+            explicacao: "Pela regra da potência, o expoente desce multiplicando e diminui 1: x² vira 2x."
+        },
+        {
+            enunciado: "Qual é a derivada de f(x) = 3x?",
+            alternativas: ["x", "0", "3", "3x"],
+            correta: 2,
+            explicacao: "A derivada de x é 1. Então a derivada de 3x é 3 × 1 = 3."
+        }
+    ],
+
+    // ==================== HISTÓRIA ====================
+
+    // Egito Antigo - Ensino Fundamental
     301: [
         {
             enunciado: "Qual rio teve papel fundamental no desenvolvimento do Egito Antigo?",
@@ -146,36 +203,20 @@ const questoes = {
             alternativas: ["Servir como túmulos para faraós.", "Funcionar como mercados populares.", "Armazenar barcos de pesca.", "Servir como teatros públicos."],
             correta: 0,
             explicacao: "Muitas pirâmides foram construídas como túmulos de faraós e faziam parte de complexos funerários ligados às crenças na vida após a morte."
-        },
-        {
-            enunciado: "Como é chamado o sistema de escrita egípcio que utilizava sinais conhecidos como hieróglifos?",
-            alternativas: ["Alfabeto latino.", "Escrita cuneiforme.", "Alfabeto cirílico.", "Escrita hieroglífica."],
-            correta: 3,
-            explicacao: "A escrita hieroglífica utilizava sinais que podiam representar sons, palavras ou ideias. Era usada, por exemplo, em monumentos e textos religiosos."
-        },
-        {
-            enunciado: "Por que os antigos egípcios realizavam a mumificação?",
-            alternativas: ["Para transformar os corpos em estátuas de pedra.", "Para preservar os corpos, de acordo com suas crenças na vida após a morte.", "Para ensinar técnicas de agricultura.", "Para preparar os corpos para competições esportivas."],
-            correta: 1,
-            explicacao: "A mumificação preservava os corpos e estava relacionada às crenças religiosas egípcias sobre a continuidade da existência após a morte."
         }
     ],
+
+    // Idade Média - Ensino Médio
     302: [
         {
-            enunciado: "Na periodização tradicional da história europeia, qual acontecimento é usado como marco do início da Idade Média, em 476?",
-            alternativas: ["A chegada dos portugueses ao Brasil.", "A Revolução Francesa.", "A queda do Império Romano do Ocidente.", "A invenção da imprensa de tipos móveis na Europa."],
-            correta: 2,
-            explicacao: "A queda do Império Romano do Ocidente, em 476, é um marco convencional do início da Idade Média na periodização tradicional da história europeia."
-        },
-        {
             enunciado: "No feudalismo europeu, o que era um feudo?",
-            alternativas: ["Uma propriedade territorial na qual se desenvolviam atividades agrícolas e relações de poder e trabalho.", "Uma fábrica de máquinas industriais.", "Uma cidade governada por um presidente eleito.", "Um navio utilizado no comércio marítimo."],
+            alternativas: ["Uma grande propriedade de terra.", "Uma fábrica de máquinas.", "Uma cidade com presidente eleito.", "Um navio de comércio."],
             correta: 0,
             explicacao: "O feudo era uma propriedade territorial que podia incluir campos, moradias, bosques e outras estruturas. Nele se desenvolviam atividades agrícolas e relações entre senhores e camponeses."
         },
         {
             enunciado: "Qual atividade econômica predominava em grande parte da Europa ocidental durante o período feudal?",
-            alternativas: ["A fabricação de automóveis.", "A produção de computadores.", "A extração de petróleo em plataformas marítimas.", "A agricultura."],
+            alternativas: ["A fabricação de automóveis.", "A produção de computadores.", "A extração de petróleo.", "A agricultura."],
             correta: 3,
             explicacao: "A economia feudal era predominantemente agrária. Grande parte da população vivia no campo e trabalhava na produção de alimentos."
         },
@@ -184,14 +225,56 @@ const questoes = {
             alternativas: ["A Organização das Nações Unidas.", "A Igreja Católica.", "A União Europeia.", "O Comitê Olímpico Internacional."],
             correta: 1,
             explicacao: "A Igreja Católica teve grande influência na sociedade medieval da Europa ocidental, participando da vida religiosa, da educação, da cultura e das relações de poder."
-        },
-        {
-            enunciado: "Nas relações de suserania e vassalagem da nobreza medieval, o que o vassalo geralmente oferecia ao suserano?",
-            alternativas: ["O direito de votar em eleições presidenciais.", "O trabalho obrigatório em fábricas.", "Fidelidade e serviços, incluindo apoio militar.", "A renúncia a qualquer obrigação militar."],
-            correta: 2,
-            explicacao: "A vassalagem envolvia compromissos entre nobres. O vassalo prestava fidelidade e serviços, como apoio militar, enquanto o suserano oferecia proteção e podia conceder um feudo."
         }
     ],
+
+    // Independência do Brasil - Vestibular
+    303: [
+        {
+            enunciado: "Em que ano o Brasil se tornou independente de Portugal?",
+            alternativas: ["1500", "1822", "1889", "1922"],
+            correta: 1,
+            explicacao: "A Independência foi proclamada em 7 de setembro de 1822."
+        },
+        {
+            enunciado: "Quem proclamou a Independência do Brasil?",
+            alternativas: ["Tiradentes.", "Getúlio Vargas.", "Dom Pedro I.", "Pedro Álvares Cabral."],
+            correta: 2,
+            explicacao: "Dom Pedro I proclamou a Independência às margens do rio Ipiranga, em São Paulo."
+        },
+        {
+            enunciado: "Antes da independência, o Brasil era colônia de qual país?",
+            alternativas: ["Portugal.", "Espanha.", "França.", "Inglaterra."],
+            correta: 0,
+            explicacao: "O Brasil foi colônia de Portugal desde a chegada dos portugueses, em 1500, até 1822."
+        }
+    ],
+
+    // Revolução Industrial - Faculdade
+    304: [
+        {
+            enunciado: "Em qual país começou a Revolução Industrial?",
+            alternativas: ["Brasil.", "Inglaterra.", "Japão.", "Egito."],
+            correta: 1,
+            explicacao: "A Revolução Industrial começou na Inglaterra, no século XVIII."
+        },
+        {
+            enunciado: "Qual máquina foi símbolo da Primeira Revolução Industrial?",
+            alternativas: ["Máquina a vapor.", "Computador.", "Celular.", "Avião."],
+            correta: 0,
+            explicacao: "A máquina a vapor movia fábricas, trens e navios, e foi o grande símbolo dessa época."
+        },
+        {
+            enunciado: "Com a Revolução Industrial, a produção passou a ser feita principalmente em:",
+            alternativas: ["Castelos.", "Navios.", "Fábricas.", "Pirâmides."],
+            correta: 2,
+            explicacao: "A produção saiu das oficinas artesanais e passou para as fábricas, com máquinas e muitos trabalhadores."
+        }
+    ],
+
+    // ==================== GEOGRAFIA ====================
+
+    // Cartografia - Ensino Fundamental
     401: [
         {
             enunciado: "O que é cartografia?",
@@ -201,7 +284,7 @@ const questoes = {
         },
         {
             enunciado: "Para que serve a escala de um mapa?",
-            alternativas: ["Para indicar a temperatura de um lugar.", "Para mostrar a população de uma cidade.", "Para representar a relação entre as distâncias no mapa e as distâncias reais.", "Para indicar a altitude dos oceanos."],
+            alternativas: ["Para indicar a temperatura.", "Para mostrar a população.", "Para comparar o tamanho no mapa com o tamanho real.", "Para indicar a altitude dos oceanos."],
             correta: 2,
             explicacao: "A escala mostra quantas vezes a realidade foi reduzida para caber no mapa. Por exemplo, na escala 1:100.000, cada 1 cm no mapa representa 100.000 cm na realidade, ou seja, 1 km."
         },
@@ -210,20 +293,10 @@ const questoes = {
             alternativas: ["Termômetro.", "Bússola.", "Barômetro.", "Microscópio."],
             correta: 1,
             explicacao: "A bússola utiliza uma agulha magnetizada que se alinha aproximadamente na direção norte-sul, ajudando na orientação geográfica."
-        },
-        {
-            enunciado: "O que são as coordenadas geográficas?",
-            alternativas: ["Linhas imaginárias usadas para localizar lugares na superfície terrestre.", "Divisões políticas entre países.", "Tipos de relevo encontrados nos continentes.", "Símbolos usados para representar o clima."],
-            correta: 0,
-            explicacao: "As coordenadas geográficas utilizam a latitude e a longitude para determinar a localização de um ponto na Terra. A latitude é medida a partir da Linha do Equador, e a longitude, a partir do meridiano de Greenwich."
-        },
-        {
-            enunciado: "Em um mapa com escala de 1:100.000, cada 1 cm representa quantos quilômetros na realidade?",
-            alternativas: ["100 km.", "10 km.", "1 km.", "0,1 km."],
-            correta: 2,
-            explicacao: "A escala indica que 1 cm no mapa equivale a 100.000 cm na realidade. Convertendo para quilômetros: 100.000 cm = 1.000 m. 1.000 m = 1 km. Portanto, 1 cm no mapa representa 1 km na realidade."
         }
     ],
+
+    // Relevo - Ensino Médio
     402: [
         {
             enunciado: "O que é relevo?",
@@ -238,24 +311,60 @@ const questoes = {
             explicacao: "As planícies são áreas relativamente planas, geralmente formadas pelo acúmulo de sedimentos transportados pela água, pelo vento ou por outros agentes naturais."
         },
         {
-            enunciado: "Qual é a principal característica dos planaltos?",
-            alternativas: ["São sempre cobertos por gelo.", "São áreas exclusivamente abaixo do nível do mar.", "São áreas onde geralmente predominam os processos de erosão.", "São áreas totalmente planas e sem erosão."],
-            correta: 2,
-            explicacao: "Nos planaltos, o desgaste das rochas e do solo pela água, pelo vento e por outros agentes costuma predominar sobre o acúmulo de sedimentos. Eles podem apresentar superfícies planas ou irregulares e não precisam estar em grandes altitudes."
-        },
-        {
-            enunciado: "Explique a diferença entre planalto e planície.",
-            alternativas: ["No planalto, geralmente predominam os processos de erosão. Na planície, geralmente predominam os processos de sedimentação, isto é, o acúmulo de sedimentos.", "No planalto predomina a sedimentação; na planície, a erosão.", "Planaltos são sempre cobertos de gelo e planícies são desertos.", "Não existe diferença entre planalto e planície."],
-            correta: 0,
-            explicacao: "A diferença principal está no processo que predomina na formação dessas áreas. Planaltos são mais associados ao desgaste do relevo, enquanto planícies são mais associadas ao acúmulo de materiais transportados pela água, pelo vento ou por outros agentes."
-        },
-        {
             enunciado: "Cite dois agentes naturais que contribuem para transformar o relevo terrestre.",
             alternativas: ["A água e o vento.", "A luz das estrelas e as fases da Lua.", "A fotossíntese e a respiração.", "A latitude e a longitude."],
             correta: 0,
-            explicacao: "A água das chuvas e dos rios pode desgastar rochas e transportar sedimentos. O vento também pode desgastar superfícies e transportar partículas. Outros agentes importantes são o gelo, os movimentos tectônicos e os vulcões."
+            explicacao: "A água das chuvas e dos rios pode desgastar rochas e transportar sedimentos. O vento também pode desgastar superfícies e transportar partículas."
         }
     ],
+
+    // Clima - Vestibular
+    403: [
+        {
+            enunciado: "O que é clima?",
+            alternativas: ["A previsão do tempo para amanhã.", "O padrão do tempo de um lugar ao longo de muitos anos.", "A chuva de um único dia.", "A altitude de um lugar."],
+            correta: 1,
+            explicacao: "O tempo é o que acontece num momento (hoje está chovendo). O clima é o padrão observado durante muitos anos."
+        },
+        {
+            enunciado: "Qual tipo de clima predomina na maior parte do Brasil?",
+            alternativas: ["Polar.", "Desértico.", "Tropical.", "Temperado frio."],
+            correta: 2,
+            explicacao: "A maior parte do Brasil fica na zona tropical, com temperaturas altas durante quase todo o ano."
+        },
+        {
+            enunciado: "Qual instrumento mede a temperatura do ar?",
+            alternativas: ["Termômetro.", "Bússola.", "Régua.", "Microscópio."],
+            correta: 0,
+            explicacao: "O termômetro mede a temperatura, um dos elementos usados para estudar o clima."
+        }
+    ],
+
+    // Globalização - Faculdade
+    404: [
+        {
+            enunciado: "O que é globalização?",
+            alternativas: ["O isolamento total dos países.", "O fim do comércio entre países.", "A maior integração entre os países na economia, na cultura e na comunicação.", "A divisão do mundo em ilhas."],
+            correta: 2,
+            explicacao: "A globalização é a aproximação entre os países, com troca de produtos, informações e culturas."
+        },
+        {
+            enunciado: "Qual tecnologia mais acelerou a globalização nas últimas décadas?",
+            alternativas: ["Carroça.", "Internet.", "Pombo-correio.", "Máquina de escrever."],
+            correta: 1,
+            explicacao: "A internet permite a comunicação instantânea entre pessoas e empresas do mundo todo."
+        },
+        {
+            enunciado: "Uma empresa que atua em vários países ao mesmo tempo é chamada de:",
+            alternativas: ["Feira livre.", "Cooperativa de bairro.", "Microempresa local.", "Multinacional."],
+            correta: 3,
+            explicacao: "Multinacional é a empresa que tem sede em um país e atua em vários outros."
+        }
+    ],
+
+    // ==================== BIOLOGIA ====================
+
+    // Ecossistema - Ensino Fundamental
     501: [
         {
             enunciado: "O que é um ecossistema?",
@@ -273,25 +382,15 @@ const questoes = {
             enunciado: "Qual é a função dos decompositores em um ecossistema?",
             alternativas: ["Produzir luz solar.", "Impedir o crescimento das plantas.", "Decompor matéria orgânica e devolver nutrientes ao ambiente.", "Consumir apenas animais vivos."],
             correta: 2,
-            explicacao: "Fungos e muitas bactérias atuam como decompositores. Eles decompõem restos de seres vivos e resíduos orgânicos, devolvendo nutrientes ao solo e à água para que possam ser reutilizados pelos organismos."
-        },
-        {
-            enunciado: "Uma lagoa possui peixes, algas, água, luz solar e microrganismos. Cite dois fatores bióticos e dois fatores abióticos desse ecossistema.",
-            alternativas: ["Fatores bióticos: peixes e algas. Fatores abióticos: água e luz solar.", "Bióticos: água e luz solar. Abióticos: peixes e algas.", "Bióticos: peixes e água. Abióticos: algas e luz solar.", "Bióticos: algas e luz solar. Abióticos: peixes e água."],
-            correta: 0,
-            explicacao: "Os fatores bióticos são os seres vivos presentes na lagoa. Os fatores abióticos são os elementos não vivos que influenciam a sobrevivência desses organismos."
-        },
-        {
-            enunciado: "Explique o que poderia acontecer com um ecossistema se a quantidade de água disponível diminuísse muito.",
-            alternativas: ["Muitos organismos poderiam morrer, migrar ou ter sua reprodução prejudicada, provocando desequilíbrios no ecossistema.", "Todos os seres vivos se reproduziriam mais rapidamente.", "A água não influencia os seres vivos.", "As plantas deixariam de precisar de água."],
-            correta: 0,
-            explicacao: "A água é essencial para as funções vitais dos seres vivos. Sua diminuição pode reduzir a vegetação, diminuir a oferta de alimento e afetar os animais que dependem das plantas ou de outros organismos para sobreviver."
+            explicacao: "Fungos e muitas bactérias atuam como decompositores. Eles decompõem restos de seres vivos e resíduos orgânicos, devolvendo nutrientes ao solo e à água."
         }
     ],
+
+    // Cadeia Alimentar - Ensino Médio
     502: [
         {
             enunciado: "O que uma cadeia alimentar representa?",
-            alternativas: ["A movimentação dos planetas.", "A transferência de matéria e energia entre os seres vivos por meio da alimentação.", "A formação das rochas.", "O ciclo da água na atmosfera."],
+            alternativas: ["A movimentação dos planetas.", "Quem serve de alimento para quem entre os seres vivos.", "A formação das rochas.", "O ciclo da água na atmosfera."],
             correta: 1,
             explicacao: "A cadeia alimentar mostra quem serve de alimento para quem. Por meio da alimentação, a matéria e a energia passam de um organismo para outro."
         },
@@ -302,24 +401,60 @@ const questoes = {
             explicacao: "O capim é um produtor porque realiza fotossíntese, utilizando a energia da luz solar para produzir matéria orgânica. Os produtores formam a base dessa cadeia alimentar."
         },
         {
-            enunciado: "Na cadeia alimentar da questão anterior, qual organismo é o consumidor secundário?",
-            alternativas: ["Capim.", "Gafanhoto.", "Sapo.", "Cobra."],
-            correta: 2,
-            explicacao: "O gafanhoto é o consumidor primário porque se alimenta do produtor, o capim. O sapo se alimenta do gafanhoto, sendo o consumidor secundário. A cobra, por sua vez, é o consumidor terciário nessa cadeia."
-        },
-        {
             enunciado: "Qual é a principal fonte de energia para a maioria das cadeias alimentares terrestres?",
             alternativas: ["A Lua.", "O Sol.", "O solo.", "O vento."],
             correta: 1,
-            explicacao: "A maioria das cadeias alimentares começa com produtores que utilizam a luz solar na fotossíntese. A energia armazenada na matéria orgânica passa, então, para os consumidores. Existem exceções, como ecossistemas que dependem da energia química."
-        },
-        {
-            enunciado: "O que poderia acontecer com a população de sapos se a quantidade de gafanhotos diminuísse muito? Explique sua resposta.",
-            alternativas: ["A população de sapos poderia diminuir porque haveria menos alimento disponível.", "A população de sapos aumentaria necessariamente, pois haveria mais alimento.", "Os sapos passariam a realizar fotossíntese.", "A falta de presas nunca afeta os sapos."],
-            correta: 0,
-            explicacao: "Os gafanhotos são uma das fontes de alimento dos sapos nessa cadeia. Se eles diminuírem muito, os sapos poderão enfrentar maior competição por alimento, migrar ou morrer. O efeito real também dependerá da disponibilidade de outras presas."
+            explicacao: "A maioria das cadeias alimentares começa com produtores que utilizam a luz solar na fotossíntese. A energia armazenada passa, então, para os consumidores."
         }
     ],
+
+    // Genética - Vestibular
+    503: [
+        {
+            enunciado: "O que o DNA guarda?",
+            alternativas: ["As informações genéticas do ser vivo.", "A energia do Sol.", "A água do corpo.", "O oxigênio do sangue."],
+            correta: 0,
+            explicacao: "O DNA guarda as informações que determinam as características de cada ser vivo."
+        },
+        {
+            enunciado: "Quem é considerado o pai da Genética?",
+            alternativas: ["Charles Darwin.", "Gregor Mendel.", "Isaac Newton.", "Albert Einstein."],
+            correta: 1,
+            explicacao: "Gregor Mendel fez experimentos com ervilhas e descobriu como as características passam de pais para filhos."
+        },
+        {
+            enunciado: "Características passadas de pais para filhos são chamadas de:",
+            alternativas: ["Climáticas.", "Artificiais.", "Hereditárias.", "Químicas."],
+            correta: 2,
+            explicacao: "Hereditário é o que se herda dos pais, como a cor dos olhos."
+        }
+    ],
+
+    // Biologia Celular - Faculdade
+    504: [
+        {
+            enunciado: "Qual é a menor unidade viva de um organismo?",
+            alternativas: ["Átomo.", "Célula.", "Órgão.", "Tecido."],
+            correta: 1,
+            explicacao: "A célula é a menor parte de um ser vivo que consegue realizar as funções da vida."
+        },
+        {
+            enunciado: "Qual organela produz energia para a célula?",
+            alternativas: ["Mitocôndria.", "Núcleo.", "Membrana plasmática.", "Vacúolo."],
+            correta: 0,
+            explicacao: "A mitocôndria faz a respiração celular, que produz a energia usada pela célula."
+        },
+        {
+            enunciado: "Qual estrutura existe na célula vegetal, mas não na animal?",
+            alternativas: ["Membrana plasmática.", "Citoplasma.", "Núcleo.", "Cloroplasto."],
+            correta: 3,
+            explicacao: "O cloroplasto faz a fotossíntese e só existe nas células das plantas e das algas."
+        }
+    ],
+
+    // ==================== FÍSICA ====================
+
+    // Sistema Solar - Ensino Fundamental
     601: [
         {
             enunciado: "Qual é a estrela localizada no centro do Sistema Solar?",
@@ -338,20 +473,10 @@ const questoes = {
             alternativas: ["Translação.", "Rotação.", "Precessão.", "Revolução lunar."],
             correta: 1,
             explicacao: "A rotação é o movimento da Terra em torno do próprio eixo e dura aproximadamente 24 horas. A parte voltada para o Sol tem dia, enquanto a parte oposta tem noite."
-        },
-        {
-            enunciado: "Qual é a principal diferença entre rotação e translação da Terra?",
-            alternativas: ["Rotação é o movimento da Terra em torno do próprio eixo. Translação é o movimento da Terra ao redor do Sol.", "Rotação é o movimento ao redor do Sol; translação é o movimento em torno do próprio eixo.", "Os dois nomes indicam o mesmo movimento.", "Rotação é o movimento da Lua e translação é o das nuvens."],
-            correta: 0,
-            explicacao: "A rotação dura aproximadamente 24 horas e está relacionada à alternância entre dia e noite. A translação dura cerca de 365 dias e 6 horas e, junto com a inclinação do eixo terrestre, está relacionada às estações do ano."
-        },
-        {
-            enunciado: "Por que os planetas permanecem em órbita ao redor do Sol, em vez de seguir em linha reta pelo espaço?",
-            alternativas: ["Porque a gravidade do Sol atrai os planetas e, junto com a velocidade que eles possuem, mantém seus movimentos orbitais.", "Porque não existe gravidade no espaço.", "Porque a luz solar impede o movimento dos planetas.", "Porque os planetas ficam parados em relação ao Sol."],
-            correta: 0,
-            explicacao: "Um planeta tende a continuar em movimento, mas a força gravitacional do Sol altera continuamente a direção desse movimento. Essa combinação permite que o planeta permaneça em órbita em vez de seguir em linha reta."
         }
     ],
+
+    // Gravidade - Ensino Médio
     602: [
         {
             enunciado: "O que é a gravidade?",
@@ -363,33 +488,69 @@ const questoes = {
             enunciado: "Por que os objetos caem em direção ao chão quando são soltos perto da superfície terrestre?",
             alternativas: ["Porque o ar sempre os empurra para baixo.", "Porque a gravidade da Terra os atrai.", "Porque não existe gravidade na atmosfera.", "Porque os objetos perdem sua massa."],
             correta: 1,
-            explicacao: "A Terra exerce uma força gravitacional sobre os objetos, acelerando-os em direção ao seu centro. Desprezando a resistência do ar, a aceleração da queda livre perto da superfície é de aproximadamente 9,8 m/s²."
+            explicacao: "A Terra exerce uma força gravitacional sobre os objetos, puxando-os em direção ao seu centro."
         },
         {
             enunciado: "Em qual lugar uma pessoa geralmente teria menor peso?",
             alternativas: ["Na Terra.", "Em Júpiter.", "Na Lua.", "No Sol."],
             correta: 2,
-            explicacao: "O peso depende da intensidade da gravidade local. Na Lua, a gravidade é aproximadamente um sexto da gravidade terrestre, então uma pessoa teria cerca de um sexto do seu peso terrestre. Sua massa continuaria a mesma."
-        },
-        {
-            enunciado: "Qual é a diferença entre massa e peso?",
-            alternativas: ["Massa é a quantidade de matéria de um corpo, medida em quilogramas (kg). Peso é a força gravitacional que atua sobre o corpo, medida em newtons (N).", "Massa é uma força medida em newtons; peso é medido em quilogramas.", "Massa e peso são a mesma grandeza e nunca mudam.", "Massa é a velocidade; peso é o volume."],
-            correta: 0,
-            explicacao: "A massa não muda quando uma pessoa vai da Terra para a Lua. O peso muda porque a gravidade é diferente. Próximo à superfície de um astro, P = m × g, em que m é a massa e g é a aceleração da gravidade."
-        },
-        {
-            enunciado: "Uma bola é lançada para cima e depois retorna ao chão. Explique como a gravidade atua durante esse movimento.",
-            alternativas: ["A gravidade atua para baixo durante todo o movimento. Na subida, diminui a velocidade da bola; na descida, aumenta sua velocidade em direção ao chão.", "A gravidade atua para cima na subida e para baixo na descida.", "A gravidade só atua quando a bola chega ao ponto mais alto.", "A gravidade deixa de atuar quando a bola sai da mão."],
-            correta: 0,
-            explicacao: "Depois que a bola deixa a mão, a gravidade continua atuando em direção ao centro da Terra. Desprezando a resistência do ar, a bola perde velocidade durante a subida, para momentaneamente no ponto mais alto e ganha velocidade durante a descida."
+            explicacao: "O peso depende da intensidade da gravidade local. Na Lua, a gravidade é aproximadamente um sexto da gravidade terrestre. A massa da pessoa continuaria a mesma."
         }
     ],
+
+    // Leis de Newton - Vestibular
+    603: [
+        {
+            enunciado: "Pela Lei da Inércia, um corpo parado e sem forças atuando sobre ele tende a:",
+            alternativas: ["Continuar parado.", "Sair voando.", "Aumentar de massa.", "Esquentar."],
+            correta: 0,
+            explicacao: "A 1ª Lei de Newton diz que um corpo continua parado (ou em movimento) se nenhuma força mudar isso."
+        },
+        {
+            enunciado: "Qual fórmula representa a 2ª Lei de Newton?",
+            alternativas: ["E = m · c²", "F = m · a", "U = R · i", "d = v · t"],
+            correta: 1,
+            explicacao: "A força é igual à massa vezes a aceleração: F = m · a."
+        },
+        {
+            enunciado: "Ao empurrar uma parede, ela empurra você de volta. Isso é a lei da:",
+            alternativas: ["Inércia.", "Gravitação.", "Ação e reação.", "Conservação da massa."],
+            correta: 2,
+            explicacao: "A 3ª Lei de Newton diz que toda ação tem uma reação de mesma intensidade e sentido contrário."
+        }
+    ],
+
+    // Eletricidade - Faculdade
+    604: [
+        {
+            enunciado: "Qual é a unidade de medida da corrente elétrica?",
+            alternativas: ["Volt.", "Ampère.", "Ohm.", "Watt."],
+            correta: 1,
+            explicacao: "A corrente elétrica é medida em ampères (A). O volt mede tensão, o ohm mede resistência e o watt mede potência."
+        },
+        {
+            enunciado: "Pela Lei de Ohm (U = R · i), se R = 10 Ω e i = 2 A, qual é a tensão U?",
+            alternativas: ["5 V", "12 V", "20 V", "8 V"],
+            correta: 2,
+            explicacao: "Basta multiplicar: U = 10 × 2 = 20 V."
+        },
+        {
+            enunciado: "Qual material é um bom condutor de eletricidade?",
+            alternativas: ["Borracha.", "Madeira seca.", "Plástico.", "Cobre."],
+            correta: 3,
+            explicacao: "Os metais, como o cobre, conduzem bem a eletricidade. Por isso os fios elétricos são de cobre."
+        }
+    ],
+
+    // ==================== QUÍMICA ====================
+
+    // Tabela Periódica - Ensino Médio
     701: [
         {
             enunciado: "Para que serve a tabela periódica?",
-            alternativas: ["Para organizar os elementos químicos de acordo com seus números atômicos e suas propriedades.", "Para organizar os planetas por tamanho.", "Para classificar apenas os elementos encontrados na natureza.", "Para mostrar somente as substâncias líquidas."],
+            alternativas: ["Para organizar os elementos químicos.", "Para organizar os planetas por tamanho.", "Para classificar os seres vivos.", "Para mostrar somente as substâncias líquidas."],
             correta: 0,
-            explicacao: "A tabela periódica organiza os elementos em ordem crescente de número atômico, que corresponde à quantidade de prótons no núcleo. Sua organização também evidencia padrões nas propriedades químicas e físicas dos elementos."
+            explicacao: "A tabela periódica organiza os elementos em ordem crescente de número atômico, que corresponde à quantidade de prótons no núcleo."
         },
         {
             enunciado: "Qual é o símbolo químico do oxigênio?",
@@ -402,24 +563,14 @@ const questoes = {
             alternativas: ["Nitrogênio.", "Neônio.", "Sódio.", "Níquel."],
             correta: 2,
             explicacao: "Na é o símbolo do sódio, cujo nome deriva do latim natrium. O nitrogênio é N, o neônio é Ne e o níquel é Ni."
-        },
-        {
-            enunciado: "Os elementos de uma mesma família ou grupo da tabela periódica geralmente apresentam características químicas semelhantes. Por quê?",
-            alternativas: ["Porque possuem o mesmo número de prótons.", "Porque possuem configurações semelhantes de elétrons na camada de valência.", "Porque possuem todos a mesma massa.", "Porque estão no mesmo período."],
-            correta: 1,
-            explicacao: "Os elétrons da camada de valência participam das ligações e das reações químicas. Por isso, elementos de um mesmo grupo frequentemente apresentam comportamentos químicos semelhantes. Eles não precisam ter a mesma massa nem o mesmo número de prótons."
-        },
-        {
-            enunciado: "Qual é a diferença entre metais e ametais? Cite uma característica comum de cada grupo.",
-            alternativas: ["Os metais geralmente conduzem bem calor e eletricidade. Os ametais geralmente são maus condutores de eletricidade.", "Metais não conduzem eletricidade; ametais são sempre bons condutores.", "Todos os metais são gases e todos os ametais são líquidos.", "Metais e ametais têm sempre as mesmas propriedades."],
-            correta: 0,
-            explicacao: "Muitos metais são brilhantes, maleáveis e bons condutores. Já muitos ametais não apresentam brilho metálico e são maus condutores. Existem exceções: por exemplo, o grafite, uma forma de carbono, conduz eletricidade."
         }
     ],
+
+    // Átomos - Ensino Fundamental
     702: [
         {
             enunciado: "O que é um átomo?",
-            alternativas: ["A menor unidade de um elemento químico que mantém sua identidade química.", "Uma mistura de vários elementos sempre visível a olho nu.", "Uma célula que forma os seres vivos.", "Uma partícula formada exclusivamente por elétrons."],
+            alternativas: ["A menor parte de um elemento químico.", "Uma mistura visível a olho nu.", "Uma célula que forma os seres vivos.", "Uma partícula feita só de elétrons."],
             correta: 0,
             explicacao: "Um átomo é formado por um núcleo, que contém prótons e geralmente nêutrons, e por elétrons na região ao redor do núcleo. Os átomos são as unidades fundamentais dos elementos químicos."
         },
@@ -427,25 +578,57 @@ const questoes = {
             enunciado: "Quais são as três principais partículas subatômicas?",
             alternativas: ["Prótons, moléculas e nêutrons.", "Prótons, elétrons e nêutrons.", "Átomos, íons e moléculas.", "Elétrons, células e prótons."],
             correta: 1,
-            explicacao: "Prótons e nêutrons ficam no núcleo do átomo, enquanto os elétrons ocupam a região ao redor dele. Essas partículas possuem propriedades diferentes, incluindo suas cargas elétricas."
+            explicacao: "Prótons e nêutrons ficam no núcleo do átomo, enquanto os elétrons ocupam a região ao redor dele."
         },
         {
             enunciado: "Qual partícula possui carga elétrica negativa?",
             alternativas: ["Próton.", "Nêutron.", "Elétron.", "Núcleo."],
             correta: 2,
-            explicacao: "O elétron possui carga elétrica negativa. O próton possui carga positiva e o nêutron não possui carga elétrica. Em um átomo neutro, a quantidade de elétrons é igual à quantidade de prótons."
+            explicacao: "O elétron possui carga elétrica negativa. O próton possui carga positiva e o nêutron não possui carga elétrica."
+        }
+    ],
+
+    // Ligações Químicas - Vestibular
+    703: [
+        {
+            enunciado: "Qual é a fórmula química da água?",
+            alternativas: ["CO₂", "H₂O", "O₂", "NaCl"],
+            correta: 1,
+            explicacao: "A água é formada por 2 átomos de hidrogênio (H) ligados a 1 átomo de oxigênio (O): H₂O."
         },
         {
-            enunciado: "Um átomo possui 8 prótons, 8 nêutrons e 8 elétrons. Responda: Qual é o seu número atômico? Qual é o seu número de massa? Esse átomo é eletricamente neutro? Por quê?",
-            alternativas: ["Número atômico: 8. Número de massa: 16. Sim, é eletricamente neutro.", "Número atômico: 16. Número de massa: 8. É neutro.", "Número atômico: 8. Número de massa: 24. Não é neutro.", "Número atômico: 8. Número de massa: 16. Tem carga positiva."],
+            enunciado: "O sal de cozinha (NaCl) é formado por qual tipo de ligação?",
+            alternativas: ["Iônica.", "Metálica.", "Covalente.", "Nenhuma ligação."],
             correta: 0,
-            explicacao: "O número atômico é o número de prótons: 8. O número de massa é a soma de prótons e nêutrons: A = Z + N = 8 + 8 = 16. As cargas dos 8 prótons e 8 elétrons se compensam, tornando o átomo neutro. Esse é um átomo de oxigênio-16."
+            explicacao: "No NaCl, o sódio perde um elétron e o cloro ganha. Essa ligação entre íons se chama ligação iônica."
         },
         {
-            enunciado: "Explique a diferença entre prótons, nêutrons e elétrons considerando suas cargas elétricas e suas posições no átomo.",
-            alternativas: ["Prótons: possuem carga positiva e ficam no núcleo. Nêutrons: não possuem carga elétrica e ficam no núcleo. Elétrons: possuem carga negativa e ficam na região ao redor do núcleo, chamada eletrosfera.", "Prótons são negativos; nêutrons são positivos; elétrons são neutros. Todos ficam no núcleo.", "Prótons e elétrons ficam no núcleo e são positivos; nêutrons ficam na eletrosfera.", "As três partículas são neutras e ficam na eletrosfera."],
+            enunciado: "Quantos átomos de hidrogênio existem em uma molécula de H₂O?",
+            alternativas: ["1", "3", "4", "2"],
+            correta: 3,
+            explicacao: "O número 2 depois do H indica que há 2 átomos de hidrogênio."
+        }
+    ],
+
+    // Química Orgânica - Faculdade
+    704: [
+        {
+            enunciado: "A Química Orgânica estuda principalmente os compostos de qual elemento?",
+            alternativas: ["Ferro.", "Carbono.", "Ouro.", "Sódio."],
+            correta: 1,
+            explicacao: "A Química Orgânica estuda os compostos de carbono, presentes em todos os seres vivos."
+        },
+        {
+            enunciado: "Qual é a fórmula do metano?",
+            alternativas: ["CH₄", "CO₂", "H₂O", "NH₃"],
             correta: 0,
-            explicacao: "Os prótons determinam o número atômico e, portanto, qual é o elemento químico. Os nêutrons contribuem para a massa do átomo e ajudam na estabilidade do núcleo. Os elétrons participam das ligações químicas e das interações entre os átomos."
+            explicacao: "O metano tem 1 átomo de carbono ligado a 4 átomos de hidrogênio: CH₄."
+        },
+        {
+            enunciado: "O etanol, usado como combustível, pertence a qual função orgânica?",
+            alternativas: ["Ácido carboxílico.", "Cetona.", "Álcool.", "Éter."],
+            correta: 2,
+            explicacao: "O etanol tem o grupo OH ligado ao carbono, característica da função álcool."
         }
     ]
 }
