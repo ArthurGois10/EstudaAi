@@ -52,13 +52,14 @@ quimica: [
 ]
 };
 
-// Nome de cada matéria igual ao das Configurações e a imagem do card.
+// Nome de cada matéria igual ao das Configurações e as imagens dos cards:
+// imagem = card escuro (Recomendados), icone = card claro (Explorar).
 const listaMaterias = [
-    { chave: "portugues", nome: "Português", imagem: "images/portugues.png" },
-    { chave: "matematica", nome: "Matemática", imagem: "images/matematica.png" },
-    { chave: "historia", nome: "História", imagem: "images/historia.png" },
-    { chave: "geografia", nome: "Geografia", imagem: "images/geografia.png" },
-    { chave: "biologia", nome: "Biologia", imagem: "images/biologia.png" },
-    { chave: "fisica", nome: "Física", imagem: "images/fisica.png" },
-    { chave: "quimica", nome: "Química", imagem: "images/quimica.png" }
+    { chave: "portugues", nome: "Português", imagem: "images/portugues.png", icone: "images/portugues2.png" },
+    { chave: "matematica", nome: "Matemática", imagem: "images/matematica.png", icone: "images/matematica2.png" },
+    { chave: "historia", nome: "História", imagem: "images/historia.png", icone: "images/historia2.png" },
+    { chave: "geografia", nome: "Geografia", imagem: "images/geografia.png", icone: "images/geografia2.png" },
+    { chave: "biologia", nome: "Biologia", imagem: "images/biologia.png", icone: "images/biologia2.png" },
+    { chave: "fisica", nome: "Física", imagem: "images/fisica.png", icone: "images/fisica2.png" },
+    { chave: "quimica", nome: "Química", imagem: "images/quimica.png", icone: "images/quimica2.png" }
 ];
