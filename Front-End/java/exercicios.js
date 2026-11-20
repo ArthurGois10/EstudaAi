@@ -3,10 +3,12 @@
 // ====================
 // O objeto materia (matérias e assuntos) vem do materias.js.
 
+const Key_Exercicio = "estudaai-exercicio-escolhido";
+
 const selectMateria = document.getElementById("materia");
 const selectAssunto = document.getElementById("assunto");
 
-selectMateria.addEventListener("change", function () {
+function carregarAssuntos() {
     const materiaSelecionada = selectMateria.value;
 
     // Remove os assuntos da seleção anterior.
@@ -30,7 +32,9 @@ selectMateria.addEventListener("change", function () {
         const opcao = new Option(assunto.nome, assunto.id);
         selectAssunto.add(opcao);
     });
-});
+}
+
+selectMateria.addEventListener("change", carregarAssuntos);
 
 const formQuestao = document.getElementById("form-questao");
 const enunciadoQuestao = document.getElementById("enunciado-questao");
@@ -211,3 +215,19 @@ botaoProxima.addEventListener("click", function () {
     mostrarQuestao();
     if (!formQuestao.hidden) enunciadoQuestao.focus();
 });
+
+// Card clicado na tela de Início: já preenche matéria e assunto.
+const escolhaInicio = JSON.parse(sessionStorage.getItem(Key_Exercicio));
+sessionStorage.removeItem(Key_Exercicio);
+
+if (escolhaInicio && materia[escolhaInicio.materia]) {
+    selectMateria.value = escolhaInicio.materia;
+    carregarAssuntos();
+    limparQuestao();
+
+    if (escolhaInicio.assunto) {
+        selectAssunto.value = escolhaInicio.assunto;
+
+        if (selectAssunto.value !== "") mostrarQuestao();
+    }
+}

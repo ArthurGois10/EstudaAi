@@ -39,11 +39,11 @@ quimica: [
 
 // Nome de cada matéria igual ao das Configurações e a imagem do card.
 const listaMaterias = [
-    { chave: "portugues", nome: "Português", imagem: "images/livro.png" },
+    { chave: "portugues", nome: "Português", imagem: "images/portugues.png" },
     { chave: "matematica", nome: "Matemática", imagem: "images/matematica.png" },
-    { chave: "historia", nome: "História", imagem: "images/livro.png" },
-    { chave: "geografia", nome: "Geografia", imagem: "images/livro.png" },
-    { chave: "biologia", nome: "Biologia", imagem: "images/livro.png" },
+    { chave: "historia", nome: "História", imagem: "images/historia.png" },
+    { chave: "geografia", nome: "Geografia", imagem: "images/geografia.png" },
+    { chave: "biologia", nome: "Biologia", imagem: "images/biologia.png" },
     { chave: "fisica", nome: "Física", imagem: "images/fisica.png" },
     { chave: "quimica", nome: "Química", imagem: "images/quimica.png" }
 ];
