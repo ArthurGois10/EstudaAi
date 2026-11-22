@@ -22,8 +22,9 @@ function criarCardConteudo(item, assunto) {
 
     card.className = "conteudos-cards2";
     linkCard.href = "exercicios.html";
-    img.src = item.icone;
-    img.alt = item.nome;
+    // Usa a imagem do assunto; se ele não tiver, usa a da matéria.
+    img.src = assunto.icone || item.icone;
+    img.alt = assunto.nome;
     tituloCard.textContent = assunto.nome;
     textoCard.textContent = assunto.nivel;
 

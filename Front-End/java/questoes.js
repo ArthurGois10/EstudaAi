@@ -539,28 +539,28 @@ const questoes = {
         }
     ],
 
-    // Gravidade - Ensino Médio
+    // Cinemática - Ensino Médio
     602: [
         {
-            id: "602-1",
-            enunciado: "O que é a gravidade?",
-            alternativas: ["Uma força que atua somente no espaço.", "Uma força de atração entre corpos que possuem massa.", "Uma forma de energia luminosa.", "Uma força que só existe na água."],
+            id: "602-4",
+            enunciado: "Um carro percorre 120 km em 2 horas. Qual foi a sua velocidade média?",
+            alternativas: ["240 km/h.", "60 km/h.", "122 km/h.", "30 km/h."],
             correta: 1,
-            explicacao: "A gravidade é a interação de atração entre corpos que possuem massa. Ela mantém os planetas em órbita e faz com que objetos próximos à superfície da Terra sejam atraídos em direção ao planeta."
+            explicacao: "A velocidade média é a distância dividida pelo tempo: 120 km ÷ 2 h = 60 km/h."
         },
         {
-            id: "602-2",
-            enunciado: "Por que os objetos caem em direção ao chão quando são soltos perto da superfície terrestre?",
-            alternativas: ["Porque o ar sempre os empurra para baixo.", "Porque a gravidade da Terra os atrai.", "Porque não existe gravidade na atmosfera.", "Porque os objetos perdem sua massa."],
-            correta: 1,
-            explicacao: "A Terra exerce uma força gravitacional sobre os objetos, puxando-os em direção ao seu centro."
-        },
-        {
-            id: "602-3",
-            enunciado: "Em qual lugar uma pessoa geralmente teria menor peso?",
-            alternativas: ["Na Terra.", "Em Júpiter.", "Na Lua.", "No Sol."],
+            id: "602-5",
+            enunciado: "No Movimento Retilíneo Uniforme (MRU), a velocidade do corpo:",
+            alternativas: ["Aumenta o tempo todo.", "Diminui o tempo todo.", "Permanece constante.", "É sempre igual a zero."],
             correta: 2,
-            explicacao: "O peso depende da intensidade da gravidade local. Na Lua, a gravidade é aproximadamente um sexto da gravidade terrestre. A massa da pessoa continuaria a mesma."
+            explicacao: "No MRU o corpo anda em linha reta com velocidade constante, ou seja, percorre distâncias iguais em tempos iguais."
+        },
+        {
+            id: "602-6",
+            enunciado: "Um carro sai do repouso e chega a 20 m/s em 4 segundos. Qual foi a sua aceleração média?",
+            alternativas: ["80 m/s².", "16 m/s².", "5 m/s².", "24 m/s²."],
+            correta: 2,
+            explicacao: "A aceleração média é a variação da velocidade dividida pelo tempo: 20 m/s ÷ 4 s = 5 m/s²."
         }
     ],
 
@@ -589,7 +589,7 @@ const questoes = {
         }
     ],
 
-    // Eletricidade - Faculdade
+    // Eletrodinâmica - Faculdade
     604: [
         {
             id: "604-1",

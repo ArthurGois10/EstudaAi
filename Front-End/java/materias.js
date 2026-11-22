@@ -1,54 +1,55 @@
-// Matérias e assuntos, compartilhados entre Exercícios e Início.
-// Cada matéria tem um assunto por nível de ensino (ainda não usado para filtrar).
+// Matérias e assuntos, compartilhados entre Exercícios, Início e Explorar.
+// Cada matéria tem um assunto por nível de ensino.
+// icone = imagem própria do assunto no Explorar (se não tiver, usa a da matéria).
 const materia = {
 
 portugues: [
-    { id: 101, nome: "Interpretação de texto", nivel: "Ensino Fundamental" },
-    { id: 102, nome: "Gramática", nivel: "Ensino Médio" },
-    { id: 103, nome: "Figuras de linguagem", nivel: "Vestibular" },
-    { id: 104, nome: "Variação linguística", nivel: "Faculdade" }
+    { id: 101, nome: "Interpretação de texto", nivel: "Ensino Fundamental", icone: "images/interpretacao_texto.png" },
+    { id: 102, nome: "Gramática", nivel: "Ensino Médio", icone: "images/gramatica.png" },
+    { id: 103, nome: "Figuras de linguagem", nivel: "Vestibular", icone: "images/figuras_linguagem.png" },
+    { id: 104, nome: "Variação linguística", nivel: "Faculdade", icone: "images/variacoes_linguisticas.png" }
 ],
 
 matematica: [
-    { id: 201, nome: "Frações", nivel: "Ensino Fundamental" },
-    { id: 202, nome: "Geometria", nivel: "Ensino Médio" },
-    { id: 203, nome: "Porcentagem", nivel: "Vestibular" },
-    { id: 204, nome: "Derivadas", nivel: "Faculdade" }
+    { id: 201, nome: "Frações", nivel: "Ensino Fundamental", icone: "images/fracoes.png" },
+    { id: 202, nome: "Geometria", nivel: "Ensino Médio", icone: "images/geometria.png" },
+    { id: 203, nome: "Porcentagem", nivel: "Vestibular", icone: "images/porcentagem.png" },
+    { id: 204, nome: "Derivadas", nivel: "Faculdade", icone: "images/derivada.png" }
 ],
 
 historia: [
-    { id: 301, nome: "Egito Antigo", nivel: "Ensino Fundamental" },
-    { id: 302, nome: "Idade Média", nivel: "Ensino Médio" },
-    { id: 303, nome: "Independência do Brasil", nivel: "Vestibular" },
-    { id: 304, nome: "Revolução Industrial", nivel: "Faculdade" }
+    { id: 301, nome: "Egito Antigo", nivel: "Ensino Fundamental", icone: "images/egito_antigo.png" },
+    { id: 302, nome: "Idade Média", nivel: "Ensino Médio", icone: "images/idade_media.png" },
+    { id: 303, nome: "Independência do Brasil", nivel: "Vestibular", icone: "images/independencia_brasil.png" },
+    { id: 304, nome: "Revolução Industrial", nivel: "Faculdade", icone: "images/revolucao_industrial.png" }
 ],
 
 geografia: [
-    { id: 401, nome: "Cartografia", nivel: "Ensino Fundamental" },
-    { id: 402, nome: "Relevo", nivel: "Ensino Médio" },
-    { id: 403, nome: "Clima", nivel: "Vestibular" },
-    { id: 404, nome: "Globalização", nivel: "Faculdade" }
+    { id: 401, nome: "Cartografia", nivel: "Ensino Fundamental", icone: "images/cartografia.png" },
+    { id: 402, nome: "Relevo", nivel: "Ensino Médio", icone: "images/relevo.png" },
+    { id: 403, nome: "Clima", nivel: "Vestibular", icone: "images/clima.png" },
+    { id: 404, nome: "Globalização", nivel: "Faculdade", icone: "images/globalizacao.png" }
 ],
 
 biologia: [
-    { id: 501, nome: "Ecossistema", nivel: "Ensino Fundamental" },
-    { id: 502, nome: "Cadeia Alimentar", nivel: "Ensino Médio" },
-    { id: 503, nome: "Genética", nivel: "Vestibular" },
-    { id: 504, nome: "Biologia Celular", nivel: "Faculdade" }
+    { id: 501, nome: "Ecossistema", nivel: "Ensino Fundamental", icone: "images/ecossistema.png" },
+    { id: 502, nome: "Cadeia Alimentar", nivel: "Ensino Médio", icone: "images/cadeia_alimentar.png" },
+    { id: 503, nome: "Genética", nivel: "Vestibular", icone: "images/genetica.png" },
+    { id: 504, nome: "Biologia Celular", nivel: "Faculdade", icone: "images/biologia_celular.png" }
 ],
 
 fisica: [
-    { id: 601, nome: "Sistema Solar", nivel: "Ensino Fundamental" },
-    { id: 602, nome: "Gravidade", nivel: "Ensino Médio" },
-    { id: 603, nome: "Leis de Newton", nivel: "Vestibular" },
-    { id: 604, nome: "Eletricidade", nivel: "Faculdade" }
+    { id: 601, nome: "Sistema Solar", nivel: "Ensino Fundamental", icone: "images/sistema_solar.png" },
+    { id: 602, nome: "Cinemática", nivel: "Ensino Médio", icone: "images/cinematica.png" },
+    { id: 603, nome: "Leis de Newton", nivel: "Vestibular", icone: "images/leis_newton.png" },
+    { id: 604, nome: "Eletrodinâmica", nivel: "Faculdade", icone: "images/eletrodinamica.png" }
 ],
 
 quimica: [
-    { id: 702, nome: "Atomos", nivel: "Ensino Fundamental" },
-    { id: 701, nome: "Tabela Periodica", nivel: "Ensino Médio" },
-    { id: 703, nome: "Ligações Químicas", nivel: "Vestibular" },
-    { id: 704, nome: "Química Orgânica", nivel: "Faculdade" }
+    { id: 702, nome: "Átomos", nivel: "Ensino Fundamental", icone: "images/atomos.png" },
+    { id: 701, nome: "Tabela Periódica", nivel: "Ensino Médio", icone: "images/tabela_periodica.png" },
+    { id: 703, nome: "Ligações Químicas", nivel: "Vestibular", icone: "images/ligacoes_quimicas.png" },
+    { id: 704, nome: "Química Orgânica", nivel: "Faculdade", icone: "images/quimica_organica.png" }
 ]
 };
 
