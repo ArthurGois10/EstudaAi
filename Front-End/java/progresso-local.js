@@ -20,7 +20,9 @@ const progressoLocal = {
         }
         // Respostas gravadas antes da sincronização ainda não foram enviadas.
         const pendentes = Array.isArray(dados.pendentes) ? dados.pendentes : Object.keys(dados.respostas);
-        return { respostas: dados.respostas, pendentes };
+        const resultado = { respostas: dados.respostas, pendentes };
+        this.migrar(resultado);
+        return resultado;
     },
 
     gravar(chave, dados) {
@@ -30,8 +32,27 @@ const progressoLocal = {
     },
 
     id(assunto, questao) {
-        // O enunciado mantém a identidade da questão mesmo se a lista for reordenada.
+        // Id fixo da questão (questoes.js): não muda se o enunciado for corrigido ou a lista reordenada.
+        return questao.id;
+    },
+
+    // Formato antigo do id (assunto + enunciado), usado só para converter respostas já salvas.
+    idAntigo(assunto, questao) {
         return JSON.stringify([String(assunto), questao.enunciado]);
+    },
+
+    // Passa as respostas salvas no formato antigo para o id fixo e marca para envio ao banco.
+    migrar(dados) {
+        Object.entries(questoes).forEach(([assunto, lista]) => lista.forEach(questao => {
+            const antigo = this.idAntigo(assunto, questao);
+            if (typeof dados.respostas[antigo] !== "boolean") return;
+            if (typeof dados.respostas[questao.id] !== "boolean") {
+                dados.respostas[questao.id] = dados.respostas[antigo];
+                if (!dados.pendentes.includes(questao.id)) dados.pendentes.push(questao.id);
+            }
+            delete dados.respostas[antigo];
+        }));
+        dados.pendentes = dados.pendentes.filter(id => typeof dados.respostas[id] === "boolean");
     },
 
     catalogo() {
@@ -65,6 +86,9 @@ const progressoLocal = {
             .order("questao_id");
         if (error) throw error;
         dados.respostas = Object.fromEntries(data.map(linha => [linha.questao_id, linha.acertou]));
+        // Respostas do banco ainda no formato antigo ganham uma linha com o id fixo.
+        this.migrar(dados);
+        await this.enviarPendentes(usuario, dados);
     },
 
     async salvar(assunto, questao, acertou) {
