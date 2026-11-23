@@ -20,6 +20,38 @@ if (tamanhoTexto[tamanhoSalvo]) {
 }
 
 
+//Menu recolhível da barra lateral (só aparece em telas pequenas, pelo CSS)
+document.addEventListener("DOMContentLoaded", function () {
+    const sidebar = document.querySelector(".sidebar");
+    const links = sidebar && sidebar.querySelector(".textos-sidebar");
+    if (!links) return;
+
+    links.id = "menu-navegacao";
+    const botaoMenu = document.createElement("button");
+    botaoMenu.type = "button";
+    botaoMenu.className = "botao-menu";
+    botaoMenu.setAttribute("aria-controls", "menu-navegacao");
+    botaoMenu.innerHTML = '<span class="icone-menu" aria-hidden="true"></span>Menu';
+    sidebar.insertBefore(botaoMenu, links);
+    document.documentElement.classList.add("menu-recolhivel");
+
+    function alternarMenu(abrir) {
+        sidebar.classList.toggle("aberta", abrir);
+        botaoMenu.setAttribute("aria-expanded", String(abrir));
+    }
+    alternarMenu(false);
+
+    botaoMenu.addEventListener("click", function () {
+        alternarMenu(!sidebar.classList.contains("aberta"));
+    });
+    document.addEventListener("keydown", function (evento) {
+        if (evento.key === "Escape" && sidebar.classList.contains("aberta")) {
+            alternarMenu(false);
+            botaoMenu.focus();
+        }
+    });
+});
+
 //Ligar botao de tema
 document.addEventListener("DOMContentLoaded", function () {
     const botaoTema = document.getElementById("botao-tema");

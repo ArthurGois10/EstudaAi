@@ -1415,3 +1415,77 @@ a.botao-config{
 
 /* Aguarda a verificação de login antes de exibir a área do estudante. */
 .verificando-sessao body { visibility: hidden; }
+
+/*==============Menu recolhível (celular e tablet)==============*/
+.botao-menu{
+    display: none;
+}
+
+@media (max-width: 960px) {
+    .menu-recolhivel .sidebar{
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0.5rem 1rem;
+    }
+    .menu-recolhivel .sidebar .logo{
+        width: 56px;
+        margin: 0.25rem;
+    }
+    .menu-recolhivel .botao-menu{
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        padding: 0.6rem 1rem;
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        border-radius: 10px;
+        background-color: transparent;
+        color: var(--cor-branco);
+        font-family: var(--font-1);
+        font-size: 1rem;
+        font-weight: 600;
+    }
+    .menu-recolhivel .botao-menu:focus-visible{
+        outline: 2px solid var(--cor-primaria);
+        outline-offset: 2px;
+    }
+    .icone-menu,
+    .icone-menu::before,
+    .icone-menu::after{
+        display: block;
+        width: 18px;
+        height: 2px;
+        border-radius: 2px;
+        background-color: currentColor;
+        transition: transform 0.2s;
+    }
+    .icone-menu{
+        position: relative;
+    }
+    .icone-menu::before,
+    .icone-menu::after{
+        content: "";
+        position: absolute;
+        left: 0;
+    }
+    .icone-menu::before{ top: -6px; }
+    .icone-menu::after{ top: 6px; }
+    .sidebar.aberta .icone-menu{ background-color: transparent; }
+    .sidebar.aberta .icone-menu::before{ transform: translateY(6px) rotate(45deg); }
+    .sidebar.aberta .icone-menu::after{ transform: translateY(-6px) rotate(-45deg); }
+
+    .menu-recolhivel .textos-sidebar{
+        display: none;
+        width: 100%;
+        gap: 0.4rem;
+        padding: 0.5rem 0 0.75rem;
+        justify-items: stretch;
+    }
+    .menu-recolhivel .sidebar.aberta .textos-sidebar{
+        display: grid;
+    }
+    .menu-recolhivel .sidebar a{
+        max-width: none;
+    }
+}
