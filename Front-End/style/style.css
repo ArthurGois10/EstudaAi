@@ -272,17 +272,20 @@ footer{
                     padding: 0px 0px 30px 0px;
                     gap: 30px;
                 }
-                    .card-exp-materiais {
+                    .card-exp-materiais, .card-exp-conteudos {
                         display: flex;
                         flex-direction: column;
                         align-items: flex-start;
-                        justify-content: flex-end;
+                        justify-content: flex-start;
+                        gap: 5px;
 
-                        padding: 10px;
+                        padding: 15px;
                         width: 250px;
-                        height: 100px;
                         border: 1px solid var(--cor-branco);
                         border-radius: 8px;
+                    }
+                    .card-exp-materiais {
+                        min-height: 140px;
                     }
 
                 .explorar-conteudos{
@@ -293,14 +296,6 @@ footer{
                     padding: 0px 0px 10px 0px;
                     gap: 30px;
                 }
-                    .card-exp-conteudos {
-                        padding: 25px;
-                        border: 1px solid var(--cor-branco);
-                        border-radius: 8px;
-                        text-align: center;
-                        align-items: center;
-                        justify-content: center;
-                    }
 
 
         .cards-inicio{
@@ -412,7 +407,7 @@ footer{
     }
 
 @media (max-width: 1250px) {
-        .explorar-materias {
+        .explorar-materias, .explorar-conteudos {
             gap: 20px;
             
         }
@@ -478,7 +473,7 @@ footer{
                 width: 100%;
                 min-width: 0;
             }
-                .explorar-materias{
+                .explorar-materias, .explorar-conteudos{
                         display: flex;
                         width: 100%;
                         max-width: 100%;
@@ -488,7 +483,7 @@ footer{
                         gap: 20px;
                         overflow-x: auto;
                 }
-                    .card-exp-materiais{
+                    .card-exp-materiais, .card-exp-conteudos{
                             width: 200px;
                             height: auto;
                             border: 1px solid var(--cor-branco);
