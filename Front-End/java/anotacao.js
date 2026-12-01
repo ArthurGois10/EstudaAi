@@ -97,6 +97,7 @@ function criarCard(anotacao) {
     botaoExcluir.textContent = "Excluir";
     botaoExcluir.addEventListener("click", function () {
         if (!confirm("Excluir a anotação \"" + anotacao.titulo + "\"?")) return;
+        if (idEditando === anotacao.id) fecharFormulario();
 
         anotacoes = anotacoes.filter(function (item) {
             return item.id !== anotacao.id;
