@@ -1,5 +1,4 @@
 -- Permite que o estudante exclua a própria conta pela tela de Configurações.
--- Execute uma vez no SQL Editor do projeto EstudaAI.
 -- O progresso é apagado junto, pela chave estrangeira com "on delete cascade".
 create or replace function public.excluir_conta()
 returns void

@@ -1,4 +1,3 @@
--- Progresso dos exercícios por conta. Execute uma vez no SQL Editor do projeto EstudaAI.
 create table if not exists public.progresso_respostas (
     user_id uuid not null default auth.uid() references auth.users (id) on delete cascade,
     questao_id text not null,

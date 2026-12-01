@@ -1,6 +1,5 @@
 // Matérias e assuntos, compartilhados entre Exercícios, Início e Explorar.
 // Cada matéria tem um assunto por nível de ensino.
-// icone = imagem própria do assunto no Explorar (se não tiver, usa a da matéria).
 const materia = {
 
 portugues: [
